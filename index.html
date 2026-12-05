@@ -1,0 +1,1050 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soumili Ghosh | Academic Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #06172e;
+    --navy2: #092344;
+    --gold: #e9bd68;
+    --gold-light: #ffdc91;
+    --white: #fffaf0;
+    --muted: #c2ccda;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+/* BACKGROUND */
+
+.site-background {
+    position: fixed;
+    inset: 0;
+    z-index: -2;
+    background:
+      radial-gradient(ellipse at 65% 45%, rgba(16,70,119,.45), transparent 48%),
+      linear-gradient(115deg, #041226 0%, #092344 55%, #102c4d 100%);
+}
+
+.site-background::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: .18;
+    background-image:
+      linear-gradient(90deg, transparent 49%, rgba(67,147,220,.25) 50%, transparent 51%),
+      linear-gradient(0deg, transparent 49%, rgba(67,147,220,.18) 50%, transparent 51%);
+    background-size: 55px 55px;
+    mask-image: linear-gradient(to right, black, transparent 75%);
+}
+
+/* HEADER */
+
+header {
+    height: 92px;
+    width: 100%;
+    padding: 0 3.5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    position: relative;
+    z-index: 20;
+    background: rgba(3,17,36,.83);
+    border-bottom: 1px solid rgba(233,189,104,.27);
+    backdrop-filter: blur(16px);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    min-width: 245px;
+}
+
+.brand-logo {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.brand-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.brand-text h2 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    line-height: 1.2;
+}
+
+.brand-text p {
+    font-family: 'Playfair Display', serif;
+    font-size: 14px;
+    color: #f0e8d9;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(13px, 2.2vw, 34px);
+}
+
+nav a {
+    text-decoration: none;
+    color: #f3f1ed;
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: var(--gold);
+}
+
+nav a.active {
+    background: linear-gradient(135deg, #ffda8a, #e7b75c);
+    color: #17243a;
+    padding: 11px 20px;
+    border-radius: 30px;
+    font-weight: 700;
+}
+
+.search-box {
+    height: 43px;
+    width: 205px;
+    border: 1px solid rgba(225,235,248,.55);
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    padding: 0 14px;
+    flex-shrink: 0;
+}
+
+.search-box input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    color: white;
+    font-size: 13px;
+}
+
+.search-box input::placeholder {
+    color: #e1e6ef;
+}
+
+.search-icon {
+    font-size: 21px;
+    color: white;
+}
+
+.menu-btn {
+    display: none;
+    color: var(--gold);
+    background: none;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 690px;
+    height: calc(100vh - 92px);
+    max-height: 850px;
+    position: relative;
+    display: grid;
+    grid-template-columns: 54% 46%;
+    align-items: center;
+    overflow: hidden;
+    padding-left: 6.5%;
+}
+
+/* TECHNOLOGY BACKGROUND DETAILS */
+
+.hero::before {
+    content: "";
+    position: absolute;
+    width: 700px;
+    height: 700px;
+    border-radius: 50%;
+    right: 4%;
+    top: 0;
+    background: radial-gradient(circle, rgba(40,104,159,.23), transparent 68%);
+}
+
+.circuit {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    width: 40%;
+    opacity: .38;
+    pointer-events: none;
+    background:
+      radial-gradient(circle at 7% 25%, #2588d6 0 3px, transparent 4px),
+      radial-gradient(circle at 20% 68%, #2588d6 0 3px, transparent 4px),
+      radial-gradient(circle at 3% 84%, #2588d6 0 3px, transparent 4px),
+      linear-gradient(90deg, transparent 0 8%, rgba(37,136,214,.4) 8.1% 8.3%, transparent 8.4%),
+      linear-gradient(0deg, transparent 0 24%, rgba(37,136,214,.3) 24.1% 24.3%, transparent 24.4%);
+    mask-image: linear-gradient(to right, black, transparent);
+}
+
+.hero-copy {
+    position: relative;
+    z-index: 5;
+    padding: 50px 0 90px;
+    animation: enterLeft 1s ease both;
+}
+
+.welcome {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: var(--gold-light);
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(19px, 2.3vw, 32px);
+    font-style: italic;
+    margin-bottom: 20px;
+}
+
+.welcome::before {
+    content: "";
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    box-shadow: 0 0 14px var(--gold);
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(56px, 7vw, 104px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -3px;
+    margin-bottom: 20px;
+    white-space: nowrap;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.designation {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 3vw, 43px);
+    font-style: italic;
+    margin-bottom: 10px;
+}
+
+.department {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(16px, 1.7vw, 23px);
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #f1eee8;
+    margin-bottom: 42px;
+}
+
+.cap {
+    color: var(--gold);
+    font-size: 28px;
+}
+
+.intro-line {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(17px, 1.8vw, 25px);
+    font-style: italic;
+    color: #f2eee8;
+    margin-bottom: 42px;
+}
+
+.hero-actions {
+    display: flex;
+    gap: 18px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 57px;
+    padding: 0 30px;
+    border-radius: 40px;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 700;
+    transition: .3s ease;
+}
+
+.btn-gold {
+    color: #17243a;
+    background: linear-gradient(120deg, #ffda8a, #e3b256);
+    box-shadow: 0 7px 25px rgba(228,181,91,.15);
+}
+
+.btn-gold:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 35px rgba(228,181,91,.35);
+}
+
+.btn-outline {
+    color: white;
+    border: 2px solid var(--gold);
+    background: rgba(5,24,47,.4);
+}
+
+.btn-outline:hover {
+    background: var(--gold);
+    color: var(--navy);
+    transform: translateY(-4px);
+}
+
+/* LARGE PORTRAIT */
+
+.hero-photo {
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    width: 47%;
+    z-index: 2;
+    overflow: hidden;
+    animation: enterRight 1.2s ease both;
+}
+
+.hero-photo::before {
+    content: "";
+    position: absolute;
+    z-index: 2;
+    left: -2px;
+    top: -8%;
+    width: 100%;
+    height: 116%;
+    border-left: 5px solid var(--gold);
+    border-radius: 55% 0 0 55%;
+    pointer-events: none;
+}
+
+.hero-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 18%;
+    display: block;
+    mask-image: linear-gradient(to right, transparent 0%, black 18%);
+}
+
+.photo-shade {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(90deg, rgba(5,23,46,.15), transparent 35%, rgba(5,23,46,.08));
+    pointer-events: none;
+}
+
+/* GOLD LIGHT DETAILS */
+
+.glow {
+    position: absolute;
+    width: 100px;
+    height: 3px;
+    background: var(--gold-light);
+    box-shadow: 0 0 16px 4px rgba(255,211,126,.65);
+    z-index: 4;
+    border-radius: 50%;
+}
+
+.glow-one {
+    left: 20%;
+    bottom: 5%;
+}
+
+.glow-two {
+    right: 16%;
+    bottom: 8%;
+}
+
+/* BOTTOM CONVERSATION SECTION */
+
+.conversation {
+    min-height: 155px;
+    position: relative;
+    z-index: 8;
+    margin-top: -55px;
+    padding: 45px 10% 30px;
+    background: #061a35;
+    border-top: 4px solid var(--gold);
+    border-radius: 48% 52% 0 0 / 18% 18% 0 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(25px, 5vw, 75px);
+    box-shadow: 0 -12px 45px rgba(0,0,0,.18);
+}
+
+.chat-symbol {
+    font-size: 48px;
+    color: var(--gold);
+    flex-shrink: 0;
+}
+
+.conversation h2 {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-size: clamp(23px, 3vw, 43px);
+    font-weight: 500;
+    white-space: nowrap;
+}
+
+.conversation h2 span {
+    color: var(--gold);
+}
+
+.conversation-divider {
+    height: 55px;
+    width: 1px;
+    background: rgba(255,255,255,.5);
+}
+
+.conversation .btn {
+    white-space: nowrap;
+    min-width: 190px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #061a35;
+    text-align: center;
+    color: #8496ac;
+    padding: 14px 20px 22px;
+    font-size: 11px;
+}
+
+/* ANIMATION */
+
+@keyframes enterLeft {
+    from { opacity: 0; transform: translateX(-35px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes enterRight {
+    from { opacity: 0; transform: translateX(35px); }
+    to { opacity: 1; transform: translateX(0); }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1150px) {
+    header {
+        padding: 0 2%;
+        gap: 12px;
+    }
+
+    .brand {
+        min-width: 205px;
+    }
+
+    .brand-logo {
+        width: 53px;
+        height: 53px;
+    }
+
+    .brand-text h2 {
+        font-size: 19px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .search-box {
+        width: 145px;
+    }
+
+    .hero {
+        padding-left: 5%;
+    }
+}
+
+@media(max-width: 850px) {
+    header {
+        height: 78px;
+        padding: 0 5%;
+    }
+
+    .brand {
+        min-width: 0;
+    }
+
+    .brand-logo {
+        width: 48px;
+        height: 48px;
+    }
+
+    .brand-text h2 {
+        font-size: 19px;
+    }
+
+    .brand-text p {
+        font-size: 12px;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 78px;
+        left: 0;
+        width: 100%;
+        background: #071b35;
+        padding: 25px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+        border-bottom: 1px solid var(--gold);
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .search-box {
+        display: none;
+    }
+
+    .hero {
+        height: auto;
+        min-height: 0;
+        max-height: none;
+        display: flex;
+        flex-direction: column;
+        padding: 85px 7% 0;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .hero-copy {
+        width: 100%;
+        padding: 0 0 30px;
+    }
+
+    .welcome {
+        justify-content: center;
+        font-size: 21px;
+    }
+
+    .welcome::before {
+        width: 30px;
+    }
+
+    .hero h1 {
+        font-size: clamp(48px, 11vw, 75px);
+        white-space: normal;
+        letter-spacing: -2px;
+    }
+
+    .designation {
+        font-size: 29px;
+    }
+
+    .department {
+        justify-content: center;
+        font-size: 16px;
+        margin-bottom: 25px;
+    }
+
+    .intro-line {
+        margin-bottom: 25px;
+    }
+
+    .hero-actions {
+        justify-content: center;
+    }
+
+    .hero-photo {
+        position: relative;
+        width: min(100%, 520px);
+        height: 470px;
+        margin: 0 auto;
+        border-radius: 230px 230px 0 0;
+        border: 2px solid var(--gold);
+        border-bottom: none;
+    }
+
+    .hero-photo img {
+        mask-image: none;
+        object-position: center 15%;
+    }
+
+    .hero-photo::before {
+        display: none;
+    }
+
+    .conversation {
+        margin-top: -2px;
+        border-radius: 25px 25px 0 0;
+        padding: 35px 6%;
+        flex-wrap: wrap;
+        gap: 20px;
+        text-align: center;
+    }
+
+    .conversation h2 {
+        white-space: normal;
+        width: 100%;
+    }
+
+    .chat-symbol {
+        font-size: 36px;
+    }
+
+    .conversation-divider {
+        display: none;
+    }
+}
+
+@media(max-width: 480px) {
+    .hero-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 300px;
+    }
+
+    .hero-photo {
+        height: 390px;
+    }
+
+    .conversation .btn {
+        width: auto;
+    }
+}
+
+/* =========================================
+   PREMIUM HERO DESIGN ENHANCEMENTS
+========================================= */
+
+/* Header polish */
+header {
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.18);
+}
+
+.brand-logo {
+    padding: 3px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.06);
+}
+
+.brand-logo img {
+    filter: drop-shadow(0 0 8px rgba(233,189,104,0.18));
+}
+
+nav a {
+    position: relative;
+    transition: color .3s ease, transform .3s ease;
+}
+
+nav a:not(.active)::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -7px;
+    width: 0;
+    height: 2px;
+    background: var(--gold);
+    transition: width .3s ease;
+}
+
+nav a:not(.active):hover::after {
+    width: 100%;
+}
+
+nav a:not(.active):hover {
+    transform: translateY(-2px);
+}
+
+/* Hero background */
+.hero {
+    isolation: isolate;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 12% 80%,
+        rgba(27,105,169,.15), transparent 30%),
+        radial-gradient(circle at 75% 20%,
+        rgba(233,189,104,.08), transparent 25%);
+}
+
+/* Welcome text */
+.welcome {
+    letter-spacing: .5px;
+    text-shadow: 0 0 22px rgba(255,220,145,.15);
+}
+
+.welcome::before {
+    width: 75px;
+}
+
+/* Main name */
+.hero h1 {
+    text-shadow: 0 8px 30px rgba(0,0,0,.22);
+}
+
+.hero h1 span {
+    background: linear-gradient(
+        120deg,
+        #fff0c8,
+        #e9bd68 48%,
+        #fff0c8
+    );
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+/* Designation */
+.designation {
+    color: #fffaf0;
+    text-shadow: 0 0 20px rgba(255,255,255,.08);
+}
+
+/* Department */
+.department {
+    color: #dce5ef;
+}
+
+.cap {
+    text-shadow: 0 0 15px rgba(233,189,104,.55);
+}
+
+/* Intro line */
+.intro-line {
+    color: #cbd8e8;
+    letter-spacing: .3px;
+}
+
+/* Buttons */
+.btn {
+    position: relative;
+    overflow: hidden;
+    letter-spacing: .2px;
+}
+
+.btn-gold {
+    box-shadow:
+        0 8px 25px rgba(228,181,91,.19),
+        inset 0 1px 0 rgba(255,255,255,.35);
+}
+
+.btn-gold:hover {
+    box-shadow:
+        0 12px 35px rgba(228,181,91,.35),
+        0 0 20px rgba(228,181,91,.12);
+}
+
+.btn-outline {
+    backdrop-filter: blur(8px);
+}
+
+/* Portrait enhancement */
+.hero-photo {
+    filter: drop-shadow(-15px 0 35px rgba(0,0,0,.18));
+}
+
+.hero-photo img {
+    object-position: center 15%;
+    transition: transform 1s ease;
+}
+
+.hero-photo:hover img {
+    transform: scale(1.025);
+}
+
+.hero-photo::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+        linear-gradient(
+            90deg,
+            rgba(5,23,46,.25),
+            transparent 38%
+        ),
+        linear-gradient(
+            0deg,
+            rgba(5,23,46,.24),
+            transparent 30%
+        );
+}
+
+/* Gold light details */
+.glow {
+    animation: softGlow 3s ease-in-out infinite alternate;
+}
+
+@keyframes softGlow {
+    from {
+        opacity: .45;
+        filter: blur(1px);
+    }
+    to {
+        opacity: 1;
+        filter: blur(3px);
+    }
+}
+
+/* Conversation section */
+.conversation {
+    background:
+        radial-gradient(
+            ellipse at 50% 0%,
+            rgba(22,73,119,.35),
+            transparent 65%
+        ),
+        #061a35;
+}
+
+.chat-symbol {
+    text-shadow: 0 0 20px rgba(233,189,104,.3);
+}
+
+/* Responsive improvements */
+@media (min-width: 851px) {
+    .hero-copy {
+        max-width: 760px;
+    }
+}
+
+@media (max-width: 1150px) and (min-width: 851px) {
+    .hero h1 {
+        font-size: clamp(52px, 6vw, 76px);
+        letter-spacing: -2px;
+    }
+
+    .hero-photo {
+        width: 45%;
+    }
+
+    .hero-copy {
+        padding-right: 12px;
+    }
+}
+
+@media (max-width: 850px) {
+    .hero-photo {
+        filter: drop-shadow(0 -10px 25px rgba(0,0,0,.2));
+    }
+
+    .hero-photo img:hover {
+        transform: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="site-background"></div>
+
+<header>
+
+    <div class="brand">
+        <div class="brand-logo">
+            <img
+              src="assets/images/gcms logo.png"
+              alt="George College Logo">
+        </div>
+
+        <div class="brand-text">
+            <h2>Soumili Ghosh</h2>
+            <p>Academic Portfolio</p>
+        </div>
+    </div>
+
+    <button class="menu-btn" onclick="toggleMenu()" aria-label="Open menu">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="index.html" class="active">⌂ Home</a>
+        <a href="pages/about.html">About</a>
+        <a href="pages/education.html">Education</a>
+        <a href="pages/teaching.html">Teaching</a>
+        <a href="pages/resource.html">Resources</a>
+        <a href="pages/research.html">Research</a>
+        <a href="pages/projects.html">Projects</a>
+        <a href="pages/contact.html">Contact</a>
+       
+    </nav>
+
+    <!-- <div class="search-box">
+        <input type="search" placeholder="Search..." aria-label="Search">
+        <span class="search-icon">⌕</span>
+    </div> -->
+
+</header>
+
+<main>
+
+<section class="hero" id="home">
+
+    <div class="circuit"></div>
+
+    <div class="hero-copy">
+
+        <div class="welcome">
+            Welcome to Academic World
+        </div>
+
+        <h1>
+            Soumili <span>Ghosh</span>
+        </h1>
+
+        <div class="designation">
+            Assistant Professor
+        </div>
+
+        <div class="department">
+            <span class="cap">◆</span>
+            Department of Computer Applications
+        </div>
+
+        <p class="intro-line">
+            Explore My Portfolio, Discover My Work.
+        </p>
+
+        <div class="hero-actions">
+
+            <a href="pages/about.html" class="btn btn-gold">
+                Explore Portfolio <span>→</span>
+            </a>
+
+            <a href="pages/resource.html" class="btn btn-outline">
+                <span>▣</span> Discover My Work
+            </a>
+
+        </div>
+
+
+    </div>
+
+    <div class="hero-photo">
+
+        <img
+          src="assets/images/soumili.png"
+          alt="Soumili Ghosh - Assistant Professor"
+          onerror="this.alt='Profile photo could not load. Please check Google Drive sharing settings.'; this.style.opacity='0';">
+
+        <div class="photo-shade"></div>
+
+    </div>
+
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+
+</section>
+
+<section class="conversation" id="contact">
+
+    <div class="chat-symbol">☏</div>
+
+    <h2>
+        Ideas Begin With a <span>Conversation.</span>
+    </h2>
+
+    <div class="conversation-divider"></div>
+
+    <a href="pages/contact.html"
+       class="btn btn-gold">
+        Get in Touch <span>→</span>
+    </a>
+
+</section>
+
+</main>
+
+<footer>
+    © 2026 Soumili Ghosh | Academic Portfolio
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("mainNav").classList.toggle("open");
+}
+
+document.querySelectorAll("#mainNav a").forEach(link => {
+    link.addEventListener("click", () => {
+        document.getElementById("mainNav").classList.remove("open");
+    });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1262 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#07152e">
+
+    <meta name="description" content="Contact Soumili Ghosh, Assistant Professor, Department of Computer Applications, George College of Management & Science. Connect for academic collaboration, research, projects and student guidance.">
+
+    <title>Contact | Soumili Ghosh</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #07152e;
+            --navy-light: #10264a;
+            --blue: #2456a6;
+            --royal: #3977d5;
+            --gold: #d9b66d;
+            --gold-light: #f1d99e;
+            --white: #ffffff;
+            --text: #26344b;
+            --muted: #6d7a8e;
+            --light: #f4f7fc;
+            --border: #e3e9f2;
+            --shadow: 0 15px 45px rgba(7, 21, 46, 0.09);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', sans-serif;
+            background: #f7f9fd;
+            color: var(--text);
+            line-height: 1.7;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        button, input, textarea, select {
+            font: inherit;
+        }
+
+        /* NAVIGATION */
+
+        header {
+            width: 100%;
+            background: rgba(7, 21, 46, 0.97);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            backdrop-filter: blur(14px);
+            border-bottom: 1px solid rgba(217, 182, 109, 0.18);
+        }
+
+        .navbar {
+            max-width: 1250px;
+            margin: auto;
+            padding: 15px 5%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: white;
+            min-width: 0;
+        }
+
+        .brand img {
+            width: 43px;
+            height: 43px;
+            object-fit: contain;
+            background: white;
+            border-radius: 9px;
+            padding: 4px;
+        }
+
+        .brand-text strong {
+            display: block;
+            font-size: 15px;
+            letter-spacing: 0.3px;
+        }
+
+        .brand-text span {
+            color: var(--gold);
+            font-size: 11px;
+            letter-spacing: 1.2px;
+            text-transform: uppercase;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 23px;
+        }
+
+        nav a {
+            color: #d6deec;
+            font-size: 13px;
+            font-weight: 500;
+            transition: 0.3s;
+            position: relative;
+            white-space: nowrap;
+        }
+
+        nav a:hover,
+        nav a.active {
+            color: var(--gold-light);
+        }
+
+        nav a.active::after {
+            content: "";
+            position: absolute;
+            left: 0;
+            bottom: -8px;
+            width: 100%;
+            height: 2px;
+            background: var(--gold);
+        }
+
+        .menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 27px;
+            cursor: pointer;
+        }
+
+        /* HERO */
+
+        .hero {
+            min-height: 390px;
+            background:
+                radial-gradient(circle at 80% 20%, rgba(57,119,213,0.28), transparent 30%),
+                radial-gradient(circle at 10% 90%, rgba(217,182,109,0.12), transparent 35%),
+                linear-gradient(120deg, #07152e, #102b55 65%, #173d72);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before,
+        .hero::after {
+            content: "";
+            position: absolute;
+            border: 1px solid rgba(217,182,109,0.16);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+
+        .hero::before {
+            width: 420px;
+            height: 420px;
+            right: -110px;
+            top: -170px;
+        }
+
+        .hero::after {
+            width: 300px;
+            height: 300px;
+            right: -50px;
+            top: -110px;
+        }
+
+        .hero-content {
+            max-width: 1250px;
+            width: 100%;
+            margin: auto;
+            padding: 80px 5%;
+            position: relative;
+            z-index: 2;
+        }
+
+        .eyebrow {
+            color: var(--gold-light);
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 {
+            color: white;
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(42px, 6vw, 65px);
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: var(--gold-light);
+        }
+
+        .hero p {
+            color: #c4d0e2;
+            font-size: 16px;
+            max-width: 620px;
+        }
+
+        .hero-line {
+            width: 75px;
+            height: 3px;
+            background: var(--gold);
+            margin-top: 27px;
+        }
+
+        /* GENERAL */
+
+        .container {
+            max-width: 1180px;
+            margin: auto;
+            padding: 85px 5%;
+        }
+
+        .section-heading {
+            margin-bottom: 45px;
+        }
+
+        .section-heading .tag {
+            color: #b18b42;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+        }
+
+        .section-heading h2 {
+            color: var(--navy);
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(30px, 4vw, 40px);
+            line-height: 1.25;
+            margin-bottom: 13px;
+        }
+
+        .section-heading p {
+            color: var(--muted);
+            max-width: 650px;
+            font-size: 14px;
+        }
+
+        /* CONTACT LAYOUT */
+
+        .contact-layout {
+            display: grid;
+            grid-template-columns: 0.9fr 1.1fr;
+            gap: 35px;
+            align-items: stretch;
+        }
+
+        .contact-info {
+            background: linear-gradient(145deg, #0a1b39, #173b70);
+            border-radius: 20px;
+            padding: 38px;
+            color: white;
+            position: relative;
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-info::after {
+            content: "";
+            position: absolute;
+            width: 230px;
+            height: 230px;
+            border: 1px solid rgba(217,182,109,0.16);
+            border-radius: 50%;
+            right: -100px;
+            bottom: -100px;
+            pointer-events: none;
+        }
+
+        .contact-info h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            margin-bottom: 12px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .contact-info > p {
+            color: #c2cee0;
+            font-size: 13px;
+            margin-bottom: 35px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 16px;
+            margin-bottom: 27px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .info-icon {
+            width: 43px;
+            height: 43px;
+            flex-shrink: 0;
+            display: grid;
+            place-items: center;
+            border-radius: 12px;
+            background: rgba(217,182,109,0.14);
+            border: 1px solid rgba(217,182,109,0.3);
+            color: var(--gold-light);
+            font-size: 19px;
+        }
+
+        .info-item h4 {
+            font-size: 13px;
+            color: var(--gold-light);
+            margin-bottom: 4px;
+        }
+
+        .info-item p,
+        .info-item a {
+            color: #e0e7f2;
+            font-size: 13px;
+            overflow-wrap: anywhere;
+        }
+
+        .info-item a:hover {
+            color: var(--gold-light);
+        }
+
+        .social-area {
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 25px;
+            margin-top: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .social-area h4 {
+            color: var(--gold-light);
+            font-size: 13px;
+            margin-bottom: 14px;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .social-links a {
+            width: 39px;
+            height: 39px;
+            display: grid;
+            place-items: center;
+            border: 1px solid rgba(255,255,255,0.24);
+            border-radius: 10px;
+            color: white;
+            font-size: 12px;
+            font-weight: 700;
+            transition: 0.3s;
+        }
+
+        .social-links a:hover {
+            background: var(--gold);
+            border-color: var(--gold);
+            color: var(--navy);
+            transform: translateY(-4px);
+        }
+
+        /* CONTACT FORM */
+
+        .contact-form {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 20px;
+            padding: 38px;
+            box-shadow: var(--shadow);
+        }
+
+        .contact-form h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 27px;
+            color: var(--navy);
+            margin-bottom: 8px;
+        }
+
+        .contact-form > p {
+            color: var(--muted);
+            font-size: 13px;
+            margin-bottom: 28px;
+        }
+
+        .form-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 17px;
+        }
+
+        .form-group {
+            margin-bottom: 19px;
+        }
+
+        .form-group label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: #34435b;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 13px 15px;
+            border: 1px solid #dfe5ee;
+            border-radius: 9px;
+            outline: none;
+            background: #fbfcfe;
+            color: var(--text);
+            font-size: 13px;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            border-color: var(--royal);
+            box-shadow: 0 0 0 3px rgba(57,119,213,0.1);
+            background: white;
+        }
+
+        .form-group textarea {
+            min-height: 135px;
+            resize: vertical;
+        }
+
+        .submit-btn {
+            border: none;
+            border-radius: 9px;
+            padding: 14px 25px;
+            background: linear-gradient(110deg, #b58b42, #e0c17e);
+            color: #101e35;
+            font-size: 13px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: 0.3s;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 9px 22px rgba(181,139,66,0.25);
+        }
+
+        .form-note {
+            color: var(--muted);
+            font-size: 11px;
+            margin-top: 14px;
+        }
+
+        /* COLLABORATION */
+
+        .collaboration {
+            background: linear-gradient(120deg, #edf3fc, #f8f5ed);
+            border-top: 1px solid #e4eaf3;
+            border-bottom: 1px solid #e4eaf3;
+        }
+
+        .collaboration-inner {
+            max-width: 1180px;
+            margin: auto;
+            padding: 65px 5%;
+            text-align: center;
+        }
+
+        .collaboration h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 34px;
+            color: var(--navy);
+            margin-bottom: 14px;
+        }
+
+        .collaboration p {
+            max-width: 690px;
+            margin: auto;
+            color: var(--muted);
+            font-size: 14px;
+        }
+
+        .collab-tags {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-top: 28px;
+        }
+
+        .collab-tags span {
+            background: white;
+            border: 1px solid #e0e7f0;
+            color: #29436a;
+            padding: 9px 17px;
+            border-radius: 30px;
+            font-size: 12px;
+            font-weight: 600;
+        }
+
+        /* FOOTER */
+
+        footer {
+            background: #061329;
+            color: #c2ccdc;
+            padding: 45px 5% 20px;
+        }
+
+        .footer-inner {
+            max-width: 1180px;
+            margin: auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            padding-bottom: 25px;
+        }
+
+        .footer-brand h3 {
+            color: white;
+            font-family: 'Playfair Display', serif;
+            font-size: 21px;
+            margin-bottom: 6px;
+        }
+
+        .footer-brand p {
+            color: #a9b7cb;
+            font-size: 12px;
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            font-size: 12px;
+            color: #c2ccdc;
+            transition: 0.3s;
+        }
+
+        .footer-links a:hover {
+            color: var(--gold-light);
+        }
+
+        .copyright {
+            max-width: 1180px;
+            margin: auto;
+            border-top: 1px solid rgba(255,255,255,0.12);
+            padding-top: 18px;
+            text-align: center;
+            color: #8796ad;
+            font-size: 11px;
+        }
+
+        /* BACK TO TOP */
+
+        .back-to-top {
+            position: fixed;
+            right: 25px;
+            bottom: 25px;
+            width: 43px;
+            height: 43px;
+            border: none;
+            border-radius: 12px;
+            background: var(--gold);
+            color: var(--navy);
+            font-size: 20px;
+            cursor: pointer;
+            display: none;
+            z-index: 900;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .back-to-top.show {
+            display: block;
+        }
+
+        /* ANIMATIONS */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(25px);
+            transition: opacity 0.7s ease, transform 0.7s ease;
+        }
+
+        .reveal.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+
+        @media (max-width: 1050px) {
+            nav {
+                gap: 13px;
+            }
+
+            nav a {
+                font-size: 12px;
+            }
+
+            .brand-text strong {
+                font-size: 13px;
+            }
+        }
+
+        @media (max-width: 850px) {
+            .menu-toggle {
+                display: block;
+            }
+
+            nav {
+                position: absolute;
+                top: 73px;
+                left: 0;
+                width: 100%;
+                background: #091a36;
+                display: none;
+                flex-direction: column;
+                align-items: stretch;
+                gap: 0;
+                padding: 12px 5% 20px;
+                border-top: 1px solid rgba(217,182,109,0.2);
+            }
+
+            nav.active {
+                display: flex;
+            }
+
+            nav a {
+                padding: 12px 0;
+                font-size: 14px;
+                border-bottom: 1px solid rgba(255,255,255,0.07);
+            }
+
+            nav a.active::after {
+                display: none;
+            }
+
+            .contact-layout {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 30px;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .navbar {
+                padding: 12px 5%;
+            }
+
+            .brand img {
+                width: 38px;
+                height: 38px;
+            }
+
+            .brand-text strong {
+                font-size: 12px;
+            }
+
+            .brand-text span {
+                font-size: 9px;
+            }
+
+            .hero {
+                min-height: 320px;
+            }
+
+            .hero-content {
+                padding: 65px 6%;
+            }
+
+            .hero p {
+                font-size: 14px;
+            }
+
+            .container {
+                padding: 60px 6%;
+            }
+
+            .section-heading {
+                margin-bottom: 30px;
+            }
+
+            .form-row {
+                grid-template-columns: 1fr;
+                gap: 0;
+            }
+
+            .contact-info,
+            .contact-form {
+                padding: 25px 22px;
+            }
+
+            .collaboration-inner {
+                padding: 55px 6%;
+            }
+
+            .collaboration h2 {
+                font-size: 28px;
+            }
+
+            .footer-inner {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .footer-links {
+                gap: 13px;
+            }
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+            *,
+            *::before,
+            *::after {
+                scroll-behavior: auto !important;
+                animation-duration: 0.01ms !important;
+                transition-duration: 0.01ms !important;
+            }
+
+            .reveal {
+                opacity: 1;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <div class="navbar">
+
+            <a href="../index.html" class="brand">
+                <img src="../assets/images/gcms logo.png" alt="George College Logo">
+
+                <div class="brand-text">
+                    <strong>Soumili Ghosh</strong>
+                    <span>Academic & Innovation Portfolio</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="mainNav">
+                ☰
+            </button>
+
+            <nav id="mainNav">
+                <a href="../index.html">⌂ Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="teaching.html">Teaching</a>
+                <a href="resource.html">Resources</a>
+                <a href="research.html">Research</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+        </div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+
+            <div class="eyebrow">Let's Connect</div>
+
+            <h1>Get in <span>Touch.</span></h1>
+
+            <p>
+                Have an academic query, research idea, collaboration proposal
+                or project discussion? I would be happy to connect and explore
+                meaningful opportunities.
+            </p>
+
+            <div class="hero-line"></div>
+
+        </div>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <section class="container">
+
+            <div class="section-heading reveal">
+
+                <div class="tag">Contact Information</div>
+
+                <h2>Let's Start a Conversation</h2>
+
+                <p>
+                    Whether you are a student seeking academic guidance,
+                    a researcher exploring collaboration, or a professional
+                    interested in exchanging ideas, feel free to reach out.
+                </p>
+
+            </div>
+
+            <div class="contact-layout">
+
+                <!-- CONTACT DETAILS -->
+                <div class="contact-info reveal">
+
+                    <h3>Contact Details</h3>
+
+                    <p>
+                        Connect with me for academic discussions,
+                        research collaboration, project guidance and
+                        professional opportunities.
+                    </p>
+
+                    <div class="info-item">
+
+                        <div class="info-icon">✉</div>
+
+                        <div>
+                            <h4>Email Address</h4>
+
+                            <a href="mailto:ghoshsoumili58@gmail.com">
+                                ghoshsoumili58@gmail.com
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <div class="info-item">
+
+                        <div class="info-icon">⌖</div>
+
+                        <div>
+                            <h4>Institution</h4>
+
+                            <p>George College of Management & Science</p>
+                            <p>Department of Computer Applications</p>
+                        </div>
+
+                    </div>
+
+                    <div class="info-item">
+
+                        <div class="info-icon">◎</div>
+
+                        <div>
+                            <h4>Professional Role</h4>
+
+                            <p>Assistant Professor</p>
+                            <p>Computer Applications</p>
+                        </div>
+
+                    </div>
+
+                    <div class="info-item">
+
+                        <div class="info-icon">⌖</div>
+
+                        <div>
+                            <h4>Location</h4>
+
+                            <p>Kolkata, West Bengal, India</p>
+                        </div>
+
+                    </div>
+
+                    <!-- SOCIAL LINKS -->
+                    <div class="social-area">
+
+                        <h4>Professional Connections</h4>
+
+                        <div class="social-links">
+
+                            <a href="https://www.linkedin.com/in/soumili-ghosh-785b36216/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="LinkedIn">
+                                in
+                            </a>
+
+                            <a href="https://github.com/soumili-ghosh"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="GitHub">
+                                GH
+                            </a>
+
+                            <a href="https://orcid.org/0009-0007-4857-8089"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                aria-label="ORCID">
+                                iD
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- CONTACT FORM -->
+                <div class="contact-form reveal">
+
+                    <h3>Send a Message</h3>
+
+                    <p>
+                        Fill in the details below to start a conversation.
+                    </p>
+
+                    <form id="contactForm">
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="name">Full Name *</label>
+
+                                <input
+                                    type="text"
+                                    id="name"
+                                    name="name"
+                                    placeholder="Enter your name"
+                                    autocomplete="name"
+                                    required
+                                >
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="email">Email Address *</label>
+
+                                <input
+                                    type="email"
+                                    id="email"
+                                    name="email"
+                                    placeholder="Enter your email"
+                                    autocomplete="email"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-row">
+
+                            <div class="form-group">
+
+                                <label for="category">Purpose of Contact *</label>
+
+                                <select id="category" name="category" required>
+
+                                    <option value="">Select a purpose</option>
+                                    <option value="Academic Query">Academic Query</option>
+                                    <option value="Student Guidance">Student Guidance</option>
+                                    <option value="Research Collaboration">Research Collaboration</option>
+                                    <option value="Project Discussion">Project Discussion</option>
+                                    <option value="Professional Opportunity">Professional Opportunity</option>
+                                    <option value="Other">Other</option>
+
+                                </select>
+
+                            </div>
+
+                            <div class="form-group">
+
+                                <label for="subject">Subject *</label>
+
+                                <input
+                                    type="text"
+                                    id="subject"
+                                    name="subject"
+                                    placeholder="Message subject"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="message">Your Message *</label>
+
+                            <textarea
+                                id="message"
+                                name="message"
+                                placeholder="Write your message here..."
+                                required
+                            ></textarea>
+
+                        </div>
+
+                        <button type="submit" class="submit-btn">
+                            Send Message <span>→</span>
+                        </button>
+
+                        <p class="form-note" id="formNote" aria-live="polite">
+                            The contact form will be connected to the website's
+                            message system. Backend integration is required
+                            before it can receive messages.
+                        </p>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- COLLABORATION SECTION -->
+        <section class="collaboration">
+
+            <div class="collaboration-inner reveal">
+
+                <div class="eyebrow" style="color:#9b7635;">
+                    Beyond the Classroom
+                </div>
+
+                <h2>Ideas Grow Through Collaboration.</h2>
+
+                <p>
+                    I believe meaningful academic and technological progress
+                    comes from sharing knowledge, exploring new perspectives
+                    and working together. Let's connect to create something
+                    valuable through learning, research and innovation.
+                </p>
+
+                <div class="collab-tags">
+
+                    <span>Academic Collaboration</span>
+                    <span>Research Discussions</span>
+                    <span>Student Mentorship</span>
+                    <span>Technology & Innovation</span>
+                    <span>Project Development</span>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-inner">
+
+            <div class="footer-brand">
+
+                <h3>Soumili Ghosh</h3>
+
+                <p>Assistant Professor | Computer Applications</p>
+
+                <p>Academic & Innovation Portfolio</p>
+
+            </div>
+
+            <div class="footer-links">
+
+                <a href="../index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="teaching.html">Teaching</a>
+                <a href="academic-resources.html">Resources</a>
+                <a href="research.html">Research</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+        </div>
+
+        <div class="copyright">
+
+            © <span id="year"></span> Soumili Ghosh. All Rights Reserved.
+
+        </div>
+
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button
+        class="back-to-top"
+        id="backToTop"
+        aria-label="Back to top">
+        ↑
+    </button>
+
+    <script>
+
+        // MOBILE NAVIGATION
+
+        const menuToggle = document.getElementById("menuToggle");
+        const mainNav = document.getElementById("mainNav");
+
+        function closeMenu() {
+            mainNav.classList.remove("active");
+
+            menuToggle.setAttribute("aria-expanded", "false");
+            menuToggle.setAttribute("aria-label", "Open navigation menu");
+
+            menuToggle.textContent = "☰";
+        }
+
+        menuToggle.addEventListener("click", () => {
+
+            const isOpen = mainNav.classList.toggle("active");
+
+            menuToggle.setAttribute("aria-expanded", isOpen);
+
+            menuToggle.setAttribute(
+                "aria-label",
+                isOpen ? "Close navigation menu" : "Open navigation menu"
+            );
+
+            menuToggle.textContent = isOpen ? "✕" : "☰";
+
+        });
+
+        mainNav.querySelectorAll("a").forEach(link => {
+
+            link.addEventListener("click", closeMenu);
+
+        });
+
+        document.addEventListener("keydown", event => {
+
+            if (event.key === "Escape") {
+                closeMenu();
+            }
+
+        });
+
+
+        // BACK TO TOP
+
+        const backToTop = document.getElementById("backToTop");
+
+        window.addEventListener("scroll", () => {
+
+            backToTop.classList.toggle(
+                "show",
+                window.scrollY > 400
+            );
+
+        });
+
+        backToTop.addEventListener("click", () => {
+
+            window.scrollTo({
+                top: 0,
+                behavior: "smooth"
+            });
+
+        });
+
+
+        // REVEAL ANIMATION
+
+        const revealElements = document.querySelectorAll(".reveal");
+
+        if ("IntersectionObserver" in window) {
+
+            const observer = new IntersectionObserver(entries => {
+
+                entries.forEach(entry => {
+
+                    if (entry.isIntersecting) {
+
+                        entry.target.classList.add("visible");
+
+                        observer.unobserve(entry.target);
+
+                    }
+
+                });
+
+            }, {
+                threshold: 0.12
+            });
+
+            revealElements.forEach(element => {
+                observer.observe(element);
+            });
+
+        } else {
+
+            revealElements.forEach(element => {
+                element.classList.add("visible");
+            });
+
+        }
+
+
+        // FOOTER YEAR
+
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+
+
+        // CONTACT FORM - FRONTEND PLACEHOLDER
+
+        document.getElementById("contactForm").addEventListener("submit", event => {
+
+            event.preventDefault();
+
+            const formNote = document.getElementById("formNote");
+
+            formNote.textContent =
+                "The form is not connected to a message-receiving backend yet. Please use the email link to contact me.";
+
+            formNote.style.color = "#b16b25";
+
+        });
+
+    </script>
+
+</body>
+</html>

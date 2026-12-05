@@ -1,0 +1,1072 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Education | Soumili Ghosh - Academic Portfolio</title>
+
+<meta name="description" content="Explore the academic journey, educational qualifications and entrance examination achievement of Soumili Ghosh.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #06172e;
+    --navy-light: #0b294a;
+    --gold: #e9bd68;
+    --gold-light: #ffdc91;
+    --white: #fffaf0;
+    --muted: #bdcadd;
+    --border: rgba(233,189,104,.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(37,100,155,.22), transparent 35%),
+        radial-gradient(circle at 10% 80%, rgba(37,100,155,.12), transparent 30%),
+        linear-gradient(120deg, #041226, #092344, #06172e);
+}
+
+/* HEADER */
+
+header {
+    min-height: 85px;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: rgba(3,17,36,.92);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 8px 30px rgba(0,0,0,.15);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    width: 56px;
+    height: 56px;
+    padding: 3px;
+    border-radius: 10px;
+    background: rgba(255,255,255,.06);
+}
+
+.brand-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.brand-text h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 21px;
+}
+
+.brand-text p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 2vw, 27px);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 13px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+nav a.active {
+    font-weight: 700;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--gold);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 95px 7% 75px;
+    position: relative;
+    animation: fadeUp .8s ease both;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold-light);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(43px, 6vw, 76px);
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    max-width: 700px;
+    margin: 20px auto 0;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 46px);
+    margin-top: 14px;
+}
+
+.section-heading h2 span {
+    color: var(--gold);
+}
+
+/* EDUCATION TIMELINE */
+
+.education-section {
+    padding: 75px 7% 85px;
+    background: rgba(1,12,27,.38);
+    border-top: 1px solid rgba(255,255,255,.05);
+}
+
+.timeline {
+    max-width: 1000px;
+    margin: auto;
+    position: relative;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 30px;
+    top: 15px;
+    bottom: 15px;
+    width: 2px;
+    background: linear-gradient(
+        to bottom,
+        var(--gold),
+        rgba(233,189,104,.12)
+    );
+}
+
+.timeline-item {
+    position: relative;
+    padding-left: 85px;
+    margin-bottom: 35px;
+    animation: fadeUp .7s ease both;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 19px;
+    top: 28px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: var(--gold);
+    border: 5px solid var(--navy);
+    box-shadow: 0 0 0 2px var(--gold);
+    z-index: 2;
+}
+
+.education-card {
+    padding: 30px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    background: linear-gradient(
+        135deg,
+        rgba(18,54,88,.78),
+        rgba(5,24,46,.9)
+    );
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 20px;
+    transition: .35s ease;
+}
+
+.education-card:hover {
+    transform: translateX(7px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 40px rgba(0,0,0,.2);
+}
+
+.degree-label {
+    display: inline-block;
+    color: var(--gold-light);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.education-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.education-card .institution {
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 7px;
+}
+
+.education-card .university {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+.education-card .year {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.score {
+    min-width: 125px;
+    text-align: center;
+    padding: 20px 15px;
+    border-radius: 14px;
+    background: rgba(233,189,104,.09);
+    border: 1px solid rgba(233,189,104,.3);
+}
+
+.score strong {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    color: var(--gold-light);
+}
+
+.score span {
+    display: block;
+    font-size: 11px;
+    color: var(--muted);
+    margin-top: 5px;
+}
+
+/* JECA ACHIEVEMENT */
+
+.jeca-section {
+    padding: 85px 7%;
+}
+
+.jeca-card {
+    max-width: 1000px;
+    margin: auto;
+    padding: 38px 42px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    border: 1px solid rgba(233,189,104,.42);
+    background:
+        radial-gradient(circle at 90% 20%, rgba(233,189,104,.13), transparent 35%),
+        linear-gradient(135deg, rgba(18,54,88,.85), rgba(5,24,46,.95));
+    transition: .35s ease;
+}
+
+.jeca-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    box-shadow: 0 18px 45px rgba(0,0,0,.22);
+}
+
+.jeca-card .degree-label {
+    margin-bottom: 14px;
+}
+
+.jeca-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 3vw, 34px);
+    margin-bottom: 12px;
+}
+
+.jeca-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 620px;
+}
+
+.jeca-card .score {
+    min-width: 150px;
+    padding: 23px 20px;
+    background: rgba(233,189,104,.12);
+}
+
+.jeca-card .score strong {
+    font-size: 48px;
+}
+
+/* ACADEMIC EXCELLENCE */
+
+.excellence {
+    padding: 85px 7%;
+    background: rgba(1,12,27,.38);
+    border-top: 1px solid rgba(255,255,255,.05);
+}
+
+.excellence-grid {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.excellence-card {
+    padding: 30px;
+    border-radius: 16px;
+    background: rgba(255,255,255,.04);
+    border: 1px solid var(--border);
+    transition: .3s;
+}
+
+.excellence-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+    background: rgba(233,189,104,.055);
+}
+
+.excellence-card .symbol {
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.excellence-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold-light);
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+
+.excellence-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* CLOSING QUOTE */
+
+.quote-section {
+    width: min(1050px, 88%);
+    margin: 75px auto 90px;
+    padding: 55px 8%;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: linear-gradient(
+        135deg,
+        rgba(12,43,76,.8),
+        rgba(5,22,43,.85)
+    );
+}
+
+.quote-section small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.quote-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 39px);
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.quote-section h2 span {
+    color: var(--gold);
+}
+
+.quote-section p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #899bb0;
+    background: #041226;
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+    header {
+        padding: 12px 3%;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+}
+
+@media(max-width: 850px) {
+    header {
+        padding: 12px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 24px 7%;
+        background: #071b35;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        border-bottom: 1px solid var(--gold);
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .education-card {
+        grid-template-columns: 1fr;
+    }
+
+    .score {
+        width: 100%;
+        max-width: 180px;
+    }
+
+    .jeca-card {
+        grid-template-columns: 1fr;
+        padding: 30px;
+    }
+
+    .jeca-card .score {
+        max-width: 180px;
+    }
+}
+
+@media(max-width: 550px) {
+    .brand-logo {
+        width: 46px;
+        height: 46px;
+    }
+
+    .brand-text h2 {
+        font-size: 18px;
+    }
+
+    .hero {
+        padding: 65px 6% 45px;
+    }
+
+    .education-section,
+    .excellence,
+    .jeca-section {
+        padding: 65px 6%;
+    }
+
+    .timeline::before {
+        left: 12px;
+    }
+
+    .timeline-item {
+        padding-left: 42px;
+    }
+
+    .timeline-dot {
+        left: 1px;
+    }
+
+    .education-card {
+        padding: 22px;
+    }
+
+    .education-card h3 {
+        font-size: 23px;
+    }
+
+    .jeca-card {
+        padding: 25px 22px;
+    }
+
+    .jeca-card h3 {
+        font-size: 25px;
+    }
+
+    .excellence-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quote-section {
+        padding: 40px 7%;
+        margin: 50px auto 65px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="brand">
+
+        <div class="brand-logo">
+            <img
+                src="../assets/images/gcms logo.png"
+                alt="George College Logo">
+        </div>
+
+        <div class="brand-text">
+            <h2>Soumili Ghosh</h2>
+            <p>Academic & Innovation Portfolio</p>
+        </div>
+
+    </div>
+
+    <button
+        class="menu-btn"
+        id="menuBtn"
+        onclick="toggleMenu()"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+
+        <a href="../index.html">Home</a>
+        <a href="about.html">About Me</a>
+        <a href="education.html" class="active">Education</a>
+        <a href="teaching.html">Teaching</a>
+        <a href="resource.html">Resources</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="hero">
+
+        <div class="eyebrow">
+            Academic Background
+        </div>
+
+        <h1>
+            My Educational <span>Journey</span>
+        </h1>
+
+        <p>
+            Every stage of education has contributed to my knowledge,
+            curiosity and passion for computer science.
+            Explore my academic qualifications and achievements.
+        </p>
+
+    </section>
+
+
+    <!-- EDUCATION TIMELINE -->
+
+    <section class="education-section">
+
+        <div class="section-heading">
+
+            <small>My Qualifications</small>
+
+            <h2>
+                Academic <span>Timeline</span>
+            </h2>
+
+        </div>
+
+        <div class="timeline">
+
+            <!-- MCA -->
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="education-card">
+
+                    <div>
+
+                        <span class="degree-label">
+                            Postgraduate Degree
+                        </span>
+
+                        <h3>Master of Computer Applications</h3>
+
+                        <p class="institution">
+                            Heritage Institute of Technology
+                        </p>
+
+                        <p class="university">
+                            Maulana Abul Kalam Azad University of Technology (MAKAUT)
+                        </p>
+
+                        <p class="year">
+                            <strong>Completion Year:</strong> 2026
+                        </p>
+
+                    </div>
+
+                    <div class="score">
+                        <strong>9.8</strong>
+                        <span>CGPA</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- BCA -->
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="education-card">
+
+                    <div>
+
+                        <span class="degree-label">
+                            Undergraduate Degree
+                        </span>
+
+                        <h3>Bachelor of Computer Applications</h3>
+
+                        <p class="institution">
+                            George College of Management & Science
+                        </p>
+
+                        <p class="university">
+                            Maulana Abul Kalam Azad University of Technology (MAKAUT)
+                        </p>
+
+                        <p class="year">
+                            <strong>Completion Year:</strong> 2024
+                        </p>
+
+                    </div>
+
+                    <div class="score">
+                        <strong>9.75</strong>
+                        <span>CGPA</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CLASS XII -->
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="education-card">
+
+                    <div>
+
+                        <span class="degree-label">
+                            Higher Secondary
+                        </span>
+
+                        <h3>Class XII</h3>
+
+                        <p class="institution">
+                            West Bengal Council of Higher Secondary Education
+                        </p>
+
+                        <p class="university">
+                            WBCHSE
+                        </p>
+
+                        <p class="year">
+                            <strong>Completion Year:</strong> 2021
+                        </p>
+
+                    </div>
+
+                    <div class="score">
+                        <strong>85%</strong>
+                        <span>Percentage</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CLASS X -->
+
+            <div class="timeline-item">
+
+                <div class="timeline-dot"></div>
+
+                <div class="education-card">
+
+                    <div>
+
+                        <span class="degree-label">
+                            Secondary Education
+                        </span>
+
+                        <h3>Class X</h3>
+
+                        <p class="institution">
+                            West Bengal Board of Secondary Education
+                        </p>
+
+                        <p class="university">
+                            WBBSE
+                        </p>
+
+                        <p class="year">
+                            <strong>Completion Year:</strong> 2019
+                        </p>
+
+                    </div>
+
+                    <div class="score">
+                        <strong>80%</strong>
+                        <span>Percentage</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- JECA ACHIEVEMENT -->
+
+    <section class="jeca-section">
+
+        <div class="section-heading">
+
+            <small>Entrance Examination Achievement</small>
+
+            <h2>
+                Competitive Exam <span>Achievement</span>
+            </h2>
+
+        </div>
+
+        <div class="jeca-card">
+
+            <div>
+
+                <span class="degree-label">
+                    West Bengal Joint Entrance Examination
+                </span>
+
+                <h3>JECA – MCA Entrance Examination</h3>
+
+                <p>
+                    Secured a General Merit Rank (GMR) of 62 in JECA,
+                    the entrance examination for admission to MCA
+                    programmes in West Bengal.
+                </p>
+
+            </div>
+
+            <div class="score">
+                <strong>62</strong>
+                <span>General Merit Rank (GMR)</span>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ACADEMIC EXCELLENCE -->
+
+    <section class="excellence">
+
+        <div class="section-heading">
+
+            <small>Beyond Qualifications</small>
+
+            <h2>
+                Academic <span>Excellence</span>
+            </h2>
+
+        </div>
+
+        <div class="excellence-grid">
+
+            <div class="excellence-card">
+
+                <div class="symbol">🎓</div>
+
+                <h3>Higher Education</h3>
+
+                <p>
+                    Completed postgraduate studies in Computer Applications,
+                    developing a deeper understanding of computing,
+                    software and emerging technologies.
+                </p>
+
+            </div>
+
+
+            <div class="excellence-card">
+
+                <div class="symbol">💻</div>
+
+                <h3>Technical Foundation</h3>
+
+                <p>
+                    Built a strong foundation in programming,
+                    computer applications, database systems and
+                    problem-solving through academic learning.
+                </p>
+
+            </div>
+
+
+            <div class="excellence-card">
+
+                <div class="symbol">📚</div>
+
+                <h3>Continuous Learning</h3>
+
+                <p>
+                    Dedicated to continuous learning, exploring
+                    emerging technologies and strengthening
+                    technical and professional skills.
+                </p>
+
+            </div>
+
+
+            <div class="excellence-card">
+
+                <div class="symbol">🔬</div>
+
+                <h3>Research & Innovation</h3>
+
+                <p>
+                    Interested in academic research, artificial
+                    intelligence, machine learning and
+                    technology-driven innovation.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CLOSING SECTION -->
+
+    <section class="quote-section">
+
+        <small>Looking Ahead</small>
+
+        <h2>
+            Learning is a journey of
+            <span>continuous growth.</span>
+        </h2>
+
+        <p>
+            My educational journey has shaped my approach towards
+            teaching, research, innovation and lifelong learning.
+            I believe that knowledge grows when it is continuously explored
+            and shared.
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 Soumili Ghosh | Academic & Innovation Portfolio
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function toggleMenu() {
+
+    const nav = document.getElementById("mainNav");
+    const button = document.getElementById("menuBtn");
+
+    nav.classList.toggle("open");
+
+    const isOpen = nav.classList.contains("open");
+
+    button.setAttribute("aria-expanded", isOpen);
+    button.textContent = isOpen ? "✕" : "☰";
+
+}
+
+document.querySelectorAll("#mainNav a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        document.getElementById("mainNav").classList.remove("open");
+
+        document.getElementById("menuBtn").textContent = "☰";
+
+        document.getElementById("menuBtn").setAttribute(
+            "aria-expanded",
+            "false"
+        );
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1211 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Software development, AI, machine learning, data analytics and academic projects by Soumili Ghosh.">
+<title>Projects | Soumili Ghosh</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #07152c;
+    --navy2: #0b1e3d;
+    --navy3: #10294d;
+    --blue: #173d6b;
+    --gold: #d6ad66;
+    --gold-light: #f0d9a8;
+    --text: #e2eaf5;
+    --muted: #a9bad0;
+    --border: rgba(169,190,220,.15);
+    --green: #65c69a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--navy);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a { text-decoration: none; }
+
+/* NAVBAR */
+
+header {
+    background: rgba(5,17,36,.97);
+    padding: 14px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+}
+
+.logo-area img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    border-radius: 7px;
+    background: white;
+}
+
+.logo-text {
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.logo-text span {
+    display: block;
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 19px;
+}
+
+nav a {
+    color: #c5d2e4;
+    font-size: 12px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    padding: 100px 8% 110px;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(44,91,145,.28), transparent 30%),
+        radial-gradient(circle at 10% 100%, rgba(214,173,102,.09), transparent 30%),
+        linear-gradient(120deg, #07152c, #10294d 65%, #173d6b);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border: 1px solid rgba(214,173,102,.15);
+    border-radius: 50%;
+    right: -150px;
+    bottom: -250px;
+}
+
+.hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px,5vw,64px);
+    line-height: 1.2;
+    color: white;
+    margin-bottom: 22px;
+}
+
+.hero h1 span { color: var(--gold); }
+
+.hero p {
+    color: #c1cee0;
+    max-width: 680px;
+    font-size: 15px;
+}
+
+.hero-line {
+    width: 75px;
+    height: 3px;
+    background: var(--gold);
+    margin-top: 30px;
+}
+
+/* COMMON */
+
+.container {
+    width: 86%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section { padding: 80px 0; }
+
+.section-heading { margin-bottom: 35px; }
+
+.small-title {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-size: clamp(28px,3vw,38px);
+    line-height: 1.3;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 12px;
+    max-width: 720px;
+    font-size: 14px;
+}
+
+/* INTRO */
+
+.project-intro {
+    background: linear-gradient(135deg,var(--navy2),var(--navy3));
+    padding: 32px;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+    margin-bottom: 38px;
+}
+
+.project-intro p {
+    color: #c0cee0;
+    font-size: 14px;
+}
+
+.project-intro strong { color: var(--gold-light); }
+
+/* FILTERS */
+
+.filter-area {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    padding: 9px 17px;
+    border-radius: 30px;
+    border: 1px solid var(--border);
+    background: #0d2140;
+    color: #c5d2e4;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--gold);
+    color: var(--navy);
+    border-color: var(--gold);
+}
+
+/* PROJECT GRID */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 23px;
+}
+
+.project-card {
+    background: linear-gradient(145deg,#102849,#0b1d38);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: .3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    border-color: rgba(214,173,102,.5);
+    box-shadow: 0 15px 35px rgba(0,0,0,.2);
+}
+
+.project-top {
+    padding: 25px 25px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+.project-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 11px;
+    background: rgba(214,173,102,.12);
+    color: var(--gold);
+    display: grid;
+    place-items: center;
+    font-size: 23px;
+}
+
+.project-status {
+    font-size: 10px;
+    font-weight: 700;
+    padding: 6px 11px;
+    border-radius: 30px;
+    white-space: nowrap;
+}
+
+.status-internship {
+    color: #9dc6ff;
+    background: rgba(90,150,220,.14);
+}
+
+.status-research {
+    color: var(--gold-light);
+    background: rgba(214,173,102,.13);
+}
+
+.status-development {
+    color: var(--green);
+    background: rgba(70,178,126,.13);
+}
+
+.status-concept {
+    color: #c3b0ff;
+    background: rgba(140,115,220,.14);
+}
+
+.project-body {
+    padding: 5px 25px 25px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-category {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.project-body h3 {
+    font-family: 'Playfair Display',serif;
+    color: white;
+    font-size: 22px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.project-description {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.project-details {
+    border-top: 1px solid var(--border);
+    padding-top: 17px;
+    margin-top: auto;
+}
+
+.detail-label {
+    color: #91a5bf;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 9px;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 7px;
+}
+
+.tech-stack span {
+    padding: 6px 10px;
+    border-radius: 5px;
+    background: rgba(100,139,185,.15);
+    border: 1px solid rgba(150,180,220,.13);
+    color: #d2deed;
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.project-empty {
+    display: none;
+    color: var(--muted);
+    text-align: center;
+    padding: 35px;
+    grid-column: 1 / -1;
+    border: 1px dashed var(--border);
+    border-radius: 12px;
+}
+
+/* FEATURED PROJECT */
+
+.featured-section {
+    background: linear-gradient(120deg,#091a34,#10294d);
+}
+
+.featured-card {
+    display: grid;
+    grid-template-columns: .9fr 1.1fr;
+    gap: 35px;
+    align-items: center;
+    background: linear-gradient(135deg,#142f54,#0d2140);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 35px;
+}
+
+.featured-visual {
+    min-height: 260px;
+    border-radius: 12px;
+    background:
+        radial-gradient(circle at 50% 40%,rgba(214,173,102,.18),transparent 40%),
+        linear-gradient(145deg,#173d6b,#091a34);
+    border: 1px solid rgba(214,173,102,.18);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    padding: 25px;
+}
+
+.featured-visual .symbol {
+    font-size: 58px;
+    color: var(--gold);
+    margin-bottom: 12px;
+}
+
+.featured-visual h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 21px;
+    color: white;
+}
+
+.featured-visual p {
+    color: var(--muted);
+    font-size: 11px;
+    margin-top: 5px;
+}
+
+.featured-content .project-category { margin-bottom: 10px; }
+
+.featured-content h2 {
+    font-family: 'Playfair Display',serif;
+    color: white;
+    font-size: 29px;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.featured-content p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 18px;
+}
+
+.featured-note {
+    color: var(--gold-light);
+    font-size: 11px;
+    margin-top: 17px;
+}
+
+/* PROJECT APPROACH */
+
+.approach-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+}
+
+.approach-card {
+    background: linear-gradient(145deg,#102849,#0b1d38);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.approach-card .number {
+    font-family: 'Playfair Display',serif;
+    color: rgba(214,173,102,.55);
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.approach-card h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.approach-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* CTA */
+
+.project-cta {
+    background:
+        radial-gradient(circle at 90% 20%,rgba(214,173,102,.13),transparent 25%),
+        linear-gradient(120deg,#102849,#173d6b);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 40px;
+    text-align: center;
+}
+
+.project-cta h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 29px;
+    color: white;
+    margin-bottom: 12px;
+}
+
+.project-cta p {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 650px;
+    margin: 0 auto 22px;
+}
+
+.cta-button {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--navy);
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.cta-button:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #050f20;
+    color: #9eafc5;
+    padding: 28px 7%;
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+}
+
+footer span { color: var(--gold); }
+
+/* BACK TO TOP */
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    z-index: 900;
+}
+
+#backToTop.show { display: block; }
+
+/* RESPONSIVE */
+
+@media(max-width:1200px) {
+    nav { gap: 12px; }
+    nav a { font-size: 11px; }
+}
+
+@media(max-width:950px) {
+    .menu-toggle { display: block; }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #07152c;
+        padding: 22px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        border-top: 1px solid var(--border);
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+    }
+
+    nav.active { display: flex; }
+    nav a { font-size: 13px; }
+
+    .featured-card {
+        grid-template-columns: 1fr;
+    }
+
+    .approach-grid {
+        grid-template-columns: repeat(2,1fr);
+    }
+}
+
+@media(max-width:650px) {
+    header { padding: 13px 5%; }
+
+    .hero { padding: 75px 6%; }
+
+    .container { width: 88%; }
+
+    .section { padding: 60px 0; }
+
+    .project-grid,
+    .approach-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .project-intro,
+    .featured-card,
+    .project-cta {
+        padding: 24px;
+    }
+
+    .featured-content h2 {
+        font-size: 24px;
+    }
+
+    .featured-visual {
+        min-height: 210px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+    <a href="../index.html" class="logo-area">
+        <img src="../assets/images/gcms logo.png" alt="GCMS Logo">
+        <div class="logo-text">
+            Soumili Ghosh
+            <span>ACADEMIC & INNOVATION PORTFOLIO</span>
+        </div>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="mainNav">☰</button>
+
+            <nav id="mainNav">
+                <a href="../index.html">⌂ Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="teaching.html">Teaching</a>
+                <a href="resource.html">Resources</a>
+                <a href="research.html">Research</a>
+                <a href="projects.html" class="active">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">Projects & Technical Innovations</div>
+
+        <h1>
+            Ideas into Reality.<br>
+            Building with <span>Technology.</span>
+        </h1>
+
+        <p>
+            A collection of my work across artificial intelligence,
+            machine learning, data analytics, research and software
+            development — focused on solving problems through technology.
+        </p>
+
+        <div class="hero-line"></div>
+    </div>
+</section>
+
+<!-- PROJECT INTRODUCTION -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small-title">My Work</div>
+            <h2>Projects & Development Portfolio</h2>
+            <p>
+                Exploring ideas, developing solutions and applying
+                computational knowledge through practical projects.
+            </p>
+        </div>
+
+        <div class="project-intro">
+            <p>
+                My project work spans <strong>AI and machine learning,
+                data analytics, natural language processing,
+                automation and academic software development</strong>.
+                These projects reflect my interest in combining
+                programming, analytical thinking and emerging
+                technologies to build useful solutions.
+            </p>
+        </div>
+
+        <!-- FILTER BUTTONS -->
+
+        <div class="filter-area">
+            <button class="filter-btn active" data-filter="all">All Projects</button>
+            <button class="filter-btn" data-filter="ai">AI & Machine Learning</button>
+            <button class="filter-btn" data-filter="analytics">Data Analytics</button>
+            <button class="filter-btn" data-filter="research">Research</button>
+            <button class="filter-btn" data-filter="software">Software & Automation</button>
+        </div>
+
+        <!-- PROJECT CARDS -->
+
+        <div class="project-grid" id="projectGrid">
+
+            <!-- INFOSYS -->
+
+            <article class="project-card" data-category="ai">
+                <div class="project-top">
+                    <div class="project-icon">📈</div>
+                    <span class="project-status status-internship">Infosys Internship</span>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-category">AI / Machine Learning</div>
+
+                    <h3>TrendSetter – Stock Market Trend Forecaster</h3>
+
+                    <p class="project-description">
+                        Developed a stock market trend forecasting
+                        application that analyses historical market
+                        data and applies machine learning models to
+                        identify and predict market trends. The project
+                        combined financial data analysis, forecasting
+                        techniques and an interactive web interface.
+                    </p>
+
+                    <div class="project-details">
+                        <div class="detail-label">Technologies & Tools</div>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>Random Forest</span>
+                            <span>Linear Regression</span>
+                            <span>Decision Tree</span>
+                            <span>ARIMA</span>
+                            <span>yfinance</span>
+                            <span>Flask</span>
+                            <span>SQLite</span>
+                            <span>Chart.js</span>
+                            <span>Gemini API</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- DELOITTE -->
+
+            <article class="project-card" data-category="analytics">
+                <div class="project-top">
+                    <div class="project-icon">📊</div>
+                    <span class="project-status status-internship">Deloitte Internship</span>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-category">Data Analytics & Visualization</div>
+
+                    <h3>Sales Data Analysis & Business Intelligence</h3>
+
+                    <p class="project-description">
+                        Analysed sales-related datasets to identify
+                        business trends, examine performance patterns
+                        and derive meaningful insights. Worked with
+                        data cleaning, exploratory analysis and
+                        dashboard-based visualization to support
+                        data-driven interpretation.
+                    </p>
+
+                    <div class="project-details">
+                        <div class="detail-label">Technologies & Tools</div>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Seaborn</span>
+                            <span>Power BI</span>
+                            <span>Tableau</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- AUTHORSHIP ATTRIBUTION -->
+
+            <article class="project-card" data-category="research">
+                <div class="project-top">
+                    <div class="project-icon">✍</div>
+                    <span class="project-status status-research">Research Project</span>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-category">NLP / Computational Linguistics</div>
+
+                    <h3>Authorship Attribution in Bengali and Maithili Corpora</h3>
+
+                    <p class="project-description">
+                        A comparative computational study exploring
+                        authorship attribution using authorship vectors
+                        and stylometric features. The work investigates
+                        linguistic patterns across Bengali and Maithili
+                        literary texts and applies machine learning
+                        techniques to distinguish writing styles.
+                    </p>
+
+                    <div class="project-details">
+                        <div class="detail-label">Technologies & Methods</div>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>NLP</span>
+                            <span>Stylometry</span>
+                            <span>Authorship Vectors</span>
+                            <span>Linear SVM</span>
+                            <span>Machine Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- AI CHATBOT -->
+
+            <article class="project-card" data-category="ai">
+                <div class="project-top">
+                    <div class="project-icon">🤖</div>
+                    <span class="project-status status-development">Development Project</span>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-category">Artificial Intelligence</div>
+
+                    <h3>AI-Powered Chatbot</h3>
+
+                    <p class="project-description">
+                        An AI chatbot development project focused on
+                        creating a conversational interface that can
+                        understand user queries and provide relevant
+                        responses. The concept explores the use of
+                        language models to make digital interactions
+                        more intuitive and accessible.
+                    </p>
+
+                    <div class="project-details">
+                        <div class="detail-label">Area of Exploration</div>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>AI</span>
+                            <span>Conversational Systems</span>
+                            <span>LLM Integration</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- VOICE ASSISTANT -->
+
+            <article class="project-card" data-category="ai">
+                <div class="project-top">
+                    <div class="project-icon">🎙</div>
+                    <span class="project-status status-development">Development Project</span>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-category">AI / Voice Technology</div>
+
+                    <h3>Intelligent Voice Assistant</h3>
+
+                    <p class="project-description">
+                        A voice-based assistant concept designed to
+                        explore speech-driven interaction, voice
+                        commands and intelligent responses. The project
+                        focuses on making human-computer interaction
+                        more natural through voice-enabled functionality.
+                    </p>
+
+                    <div class="project-details">
+                        <div class="detail-label">Area of Exploration</div>
+                        <div class="tech-stack">
+                            <span>Python</span>
+                            <span>Speech Recognition</span>
+                            <span>Voice Interaction</span>
+                            <span>AI Integration</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- ATTENDANCE -->
+
+            <article class="project-card" data-category="software">
+                <div class="project-top">
+                    <div class="project-icon">🗓</div>
+                    <span class="project-status status-development">Development Project</span>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-category">Academic Software</div>
+
+                    <h3>Smart Attendance Management System</h3>
+
+                    <p class="project-description">
+                        An academic attendance management project
+                        focused on simplifying attendance recording,
+                        organizing student attendance information
+                        and supporting efficient monitoring of
+                        attendance records.
+                    </p>
+
+                    <div class="project-details">
+                        <div class="detail-label">Project Focus</div>
+                        <div class="tech-stack">
+                            <span>Automation</span>
+                            <span>Attendance Tracking</span>
+                            <span>Record Management</span>
+                            <span>Academic Workflow</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <!-- GCMS VISIONCARE -->
+
+            <article class="project-card" data-category="software">
+                <div class="project-top">
+                    <div class="project-icon">👁</div>
+                    <span class="project-status status-development">Academic Automation</span>
+                </div>
+
+                <div class="project-body">
+                    <div class="project-category">Web Application / Automation</div>
+
+                    <h3>GCMS VisionCare</h3>
+
+                    <p class="project-description">
+                        An academic eye-camp information management
+                        concept for organizing student intake,
+                        collecting basic registration details and
+                        supporting report sharing through a
+                        digital workflow.
+                    </p>
+
+                    <div class="project-details">
+                        <div class="detail-label">Technologies & Tools</div>
+                        <div class="tech-stack">
+                            <span>Google Apps Script</span>
+                            <span>Google Sheets</span>
+                            <span>Google Drive</span>
+                            <span>Gmail Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            
+
+    </div>
+</section>
+
+<!-- FEATURED PROJECT -->
+
+<section class="section featured-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small-title">Featured Work</div>
+            <h2>Research Meets Technology</h2>
+            <p>
+                Bringing computational methods and academic research
+                together to explore complex problems.
+            </p>
+        </div>
+
+        <div class="featured-card">
+
+            <div class="featured-visual">
+                <div class="symbol">⌘</div>
+                <h3>Computational Authorship Analysis</h3>
+                <p>Bengali & Maithili Language Corpora</p>
+            </div>
+
+            <div class="featured-content">
+                <div class="project-category">Research & Machine Learning</div>
+
+                <h2>Understanding Writing Through Data</h2>
+
+                <p>
+                    This research explores the computational analysis
+                    of literary writing styles using authorship vectors,
+                    stylometric features and machine learning.
+                    It brings together language, statistics and
+                    artificial intelligence to study authorship
+                    patterns across two languages.
+                </p>
+
+                <div class="tech-stack">
+                    <span>Python</span>
+                    <span>Stylometry</span>
+                    <span>Linear SVM</span>
+                    <span>NLP</span>
+                    <span>Authorship Vectors</span>
+                </div>
+
+                <div class="featured-note">
+                    Research manuscript in progress.
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT APPROACH -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small-title">My Approach</div>
+            <h2>From Problem to Solution</h2>
+            <p>
+                The principles that guide my project development
+                and technical exploration.
+            </p>
+        </div>
+
+        <div class="approach-grid">
+
+            <div class="approach-card">
+                <div class="number">01</div>
+                <h3>Understand the Problem</h3>
+                <p>
+                    Identify the real-world or academic problem
+                    and understand the requirements before
+                    selecting a solution.
+                </p>
+            </div>
+
+            <div class="approach-card">
+                <div class="number">02</div>
+                <h3>Explore Technology</h3>
+                <p>
+                    Select appropriate programming tools,
+                    frameworks and computational techniques
+                    based on the problem.
+                </p>
+            </div>
+
+            <div class="approach-card">
+                <div class="number">03</div>
+                <h3>Build & Improve</h3>
+                <p>
+                    Develop practical solutions, evaluate
+                    their performance and improve them
+                    through continuous learning.
+                </p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+
+<section class="section" style="padding-top:0;">
+    <div class="container">
+
+        <div class="project-cta">
+            <h2>Have an Idea or Project in Mind?</h2>
+
+            <p>
+                I am interested in exploring innovative ideas,
+                academic collaborations and technology-driven
+                solutions.
+            </p>
+
+            <a href="contact.html" class="cta-button">
+                Get in Touch →
+            </a>
+        </div>
+
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>
+        © 2026 <span>Soumili Ghosh</span> |
+        Academic & Innovation Portfolio
+    </p>
+</footer>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+
+<script>
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", () => {
+    const isOpen = mainNav.classList.toggle("active");
+
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+mainNav.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+        mainNav.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    });
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        mainNav.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    }
+});
+
+// PROJECT FILTER
+
+const filterButtons = document.querySelectorAll(".filter-btn");
+const projectCards = document.querySelectorAll(".project-card");
+const projectEmpty = document.getElementById("projectEmpty");
+
+filterButtons.forEach(button => {
+    button.addEventListener("click", () => {
+
+        filterButtons.forEach(btn => btn.classList.remove("active"));
+        button.classList.add("active");
+
+        const selectedFilter = button.dataset.filter;
+        let visibleCount = 0;
+
+        projectCards.forEach(card => {
+            const category = card.dataset.category;
+
+            const shouldShow =
+                selectedFilter === "all" ||
+                category === selectedFilter;
+
+            card.style.display = shouldShow ? "flex" : "none";
+
+            if (shouldShow) visibleCount++;
+        });
+
+        projectEmpty.style.display =
+            visibleCount === 0 ? "block" : "none";
+    });
+});
+
+// BACK TO TOP
+
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("show", window.scrollY > 350);
+});
+
+backToTop.addEventListener("click", () => {
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+});
+</script>
+
+</body>
+</html>

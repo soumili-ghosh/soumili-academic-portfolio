@@ -1,0 +1,893 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Research profile, publications and ongoing research of Soumili Ghosh.">
+<title>Research | Soumili Ghosh</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #07152c;
+    --navy2: #0b1e3d;
+    --navy3: #10294d;
+    --blue: #173d6b;
+    --blue2: #214d7d;
+    --gold: #d6ad66;
+    --gold-light: #f0d9a8;
+    --text: #e2eaf5;
+    --muted: #a9bad0;
+    --border: rgba(169,190,220,.15);
+    --green: #65c69a;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--navy);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+a { text-decoration: none; }
+
+/* NAVBAR */
+
+header {
+    background: rgba(5,17,36,.97);
+    padding: 14px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border);
+    backdrop-filter: blur(12px);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+}
+
+.logo-area img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+    border-radius: 7px;
+    background: white;
+}
+
+.logo-text {
+    color: white;
+    font-weight: 700;
+    font-size: 15px;
+    line-height: 1.4;
+}
+
+.logo-text span {
+    display: block;
+    color: var(--gold);
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+}
+
+nav a {
+    color: #c5d2e4;
+    font-size: 11px;
+    font-weight: 500;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+    padding: 100px 8% 110px;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(44,91,145,.28), transparent 30%),
+        radial-gradient(circle at 10% 100%, rgba(214,173,102,.09), transparent 30%),
+        linear-gradient(120deg, #07152c, #10294d 65%, #173d6b);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    width: 420px;
+    height: 420px;
+    border: 1px solid rgba(214,173,102,.15);
+    border-radius: 50%;
+    right: -150px;
+    bottom: -250px;
+}
+
+.hero-content {
+    max-width: 850px;
+    position: relative;
+    z-index: 1;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px,5vw,64px);
+    line-height: 1.2;
+    color: white;
+    margin-bottom: 22px;
+}
+
+.hero h1 span { color: var(--gold); }
+
+.hero p {
+    color: #c1cee0;
+    max-width: 680px;
+    font-size: 15px;
+}
+
+.hero-line {
+    width: 75px;
+    height: 3px;
+    background: var(--gold);
+    margin-top: 30px;
+}
+
+/* COMMON */
+
+.container {
+    width: 86%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.section { padding: 80px 0; }
+
+.section-heading { margin-bottom: 38px; }
+
+.small-title {
+    color: var(--gold);
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    color: white;
+    font-size: clamp(28px,3vw,38px);
+    line-height: 1.3;
+}
+
+.section-heading p {
+    color: var(--muted);
+    margin-top: 12px;
+    max-width: 720px;
+    font-size: 14px;
+}
+
+/* RESEARCH PROFILE */
+
+.research-intro {
+    background: linear-gradient(135deg,var(--navy2),var(--navy3));
+    padding: 32px;
+    border-radius: 13px;
+    border: 1px solid var(--border);
+    box-shadow: 0 12px 35px rgba(0,0,0,.15);
+}
+
+.research-intro p {
+    color: #c0cee0;
+    font-size: 14px;
+}
+
+.research-intro strong { color: var(--gold-light); }
+
+/* INTERESTS */
+
+.interest-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 18px;
+    margin-top: 30px;
+}
+
+.interest-card {
+    background: linear-gradient(145deg,#102849,#0b1d38);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+    transition: .3s;
+}
+
+.interest-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(214,173,102,.55);
+    box-shadow: 0 12px 30px rgba(0,0,0,.2);
+}
+
+.interest-icon {
+    width: 45px;
+    height: 45px;
+    background: rgba(214,173,102,.12);
+    color: var(--gold);
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    font-size: 21px;
+    margin-bottom: 16px;
+}
+
+.interest-card h3 {
+    color: white;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.interest-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+/* PUBLICATION */
+
+.publication-card {
+    background: linear-gradient(135deg,#102849,#0b1d38);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 35px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 25px;
+    align-items: start;
+    box-shadow: 0 12px 35px rgba(0,0,0,.16);
+    transition: .3s;
+}
+
+.publication-card:hover {
+    border-color: rgba(214,173,102,.5);
+    transform: translateY(-3px);
+}
+
+.publication-label {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    background: rgba(70,178,126,.13);
+    color: var(--green);
+    padding: 6px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.publication-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    line-height: 1.5;
+    color: white;
+    margin-bottom: 15px;
+}
+
+.publication-description {
+    font-size: 14px;
+    color: var(--muted);
+    max-width: 750px;
+}
+
+.publication-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 25px;
+    margin-top: 22px;
+    color: #b4c3d8;
+    font-size: 12px;
+}
+
+.publication-actions {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 11px 19px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.btn-primary {
+    background: var(--gold);
+    color: var(--navy);
+}
+
+.btn-primary:hover {
+    background: var(--gold-light);
+    transform: translateY(-2px);
+}
+
+.btn-outline {
+    border: 1px solid var(--gold);
+    color: var(--gold-light);
+}
+
+.btn-outline:hover {
+    background: rgba(214,173,102,.1);
+}
+
+.publication-number {
+    font-family: 'Playfair Display',serif;
+    font-size: 48px;
+    color: rgba(214,173,102,.25);
+}
+
+/* ONGOING RESEARCH */
+
+.ongoing-section {
+    background: linear-gradient(120deg,#091a34,#10294d);
+}
+
+.ongoing-card {
+    background: linear-gradient(135deg,#142f54,#0d2140);
+    border-radius: 15px;
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    padding: 35px;
+    position: relative;
+    box-shadow: 0 12px 35px rgba(0,0,0,.16);
+}
+
+.ongoing-label {
+    display: inline-block;
+    background: rgba(214,173,102,.13);
+    color: var(--gold-light);
+    padding: 6px 13px;
+    border-radius: 30px;
+    font-size: 11px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.ongoing-card h3 {
+    font-family: 'Playfair Display',serif;
+    font-size: 25px;
+    color: white;
+    line-height: 1.5;
+    max-width: 850px;
+    margin-bottom: 15px;
+}
+
+.ongoing-card p {
+    color: var(--muted);
+    font-size: 14px;
+    max-width: 850px;
+}
+
+.research-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+    margin-top: 22px;
+}
+
+.research-tags span {
+    padding: 7px 13px;
+    border-radius: 5px;
+    background: rgba(100,139,185,.15);
+    border: 1px solid rgba(150,180,220,.13);
+    color: #d2deed;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* ORCID */
+
+.orcid-section { padding: 75px 0; }
+
+.orcid-card {
+    background:
+        radial-gradient(circle at 90% 20%,rgba(214,173,102,.13),transparent 25%),
+        linear-gradient(120deg,#102849,#173d6b);
+    border: 1px solid var(--border);
+    border-radius: 17px;
+    padding: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.orcid-content h2 {
+    font-family: 'Playfair Display',serif;
+    font-size: 29px;
+    color: white;
+    margin-bottom: 10px;
+}
+
+.orcid-content p {
+    color: #c0cee0;
+    font-size: 14px;
+    max-width: 600px;
+}
+
+.orcid-id {
+    color: var(--gold-light);
+    font-size: 12px;
+    margin-top: 12px;
+    letter-spacing: .5px;
+}
+
+.orcid-button {
+    background: var(--gold);
+    color: var(--navy);
+    padding: 13px 20px;
+    border-radius: 6px;
+    font-weight: 700;
+    font-size: 12px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+.orcid-button:hover {
+    background: var(--gold-light);
+    transform: translateY(-3px);
+}
+
+/* FOOTER */
+
+footer {
+    background: #050f20;
+    color: #9eafc5;
+    padding: 28px 7%;
+    text-align: center;
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+}
+
+footer span { color: var(--gold); }
+
+/* BACK TO TOP */
+
+#backToTop {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 42px;
+    height: 42px;
+    border: none;
+    border-radius: 50%;
+    background: var(--gold);
+    color: var(--navy);
+    font-size: 20px;
+    cursor: pointer;
+    display: none;
+    z-index: 900;
+}
+
+#backToTop.show { display: block; }
+
+/* RESPONSIVE */
+
+@media(max-width:1200px) {
+    nav { gap: 12px; }
+    nav a { font-size: 10px; }
+}
+
+@media(max-width:950px) {
+    .menu-toggle { display: block; }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        width: 100%;
+        background: #07152c;
+        padding: 22px 7%;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+        border-top: 1px solid var(--border);
+        max-height: calc(100vh - 70px);
+        overflow-y: auto;
+    }
+
+    nav.active { display: flex; }
+    nav a { font-size: 13px; }
+
+    .interest-grid { grid-template-columns: repeat(2,1fr); }
+}
+
+@media(max-width:650px) {
+    header { padding: 13px 5%; }
+
+    .hero { padding: 75px 6%; }
+
+    .container { width: 88%; }
+
+    .section { padding: 60px 0; }
+
+    .interest-grid { grid-template-columns: 1fr; }
+
+    .research-intro,
+    .publication-card,
+    .ongoing-card { padding: 24px; }
+
+    .publication-card { grid-template-columns: 1fr; }
+
+    .publication-number { display: none; }
+
+    .publication-card h3,
+    .ongoing-card h3 { font-size: 21px; }
+
+    .orcid-card {
+        padding: 30px 25px;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .orcid-content h2 { font-size: 25px; }
+
+    .orcid-button { white-space: normal; }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *, *::before, *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<header>
+    <a href="../index.html" class="logo-area">
+        <img src="../assets/images/gcms logo.png" alt="GCMS Logo">
+        <div class="logo-text">
+            Soumili Ghosh
+            <span>ACADEMIC & INNOVATION PORTFOLIO</span>
+        </div>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle"
+            aria-label="Toggle navigation"
+            aria-expanded="false"
+            aria-controls="mainNav">☰</button>
+
+            <nav id="mainNav">
+                <a href="../index.html">⌂ Home</a>
+                <a href="about.html">About</a>
+                <a href="education.html">Education</a>
+                <a href="teaching.html">Teaching</a>
+                <a href="resource.html">Resources</a>
+                <a href="research.html" class="active">Research</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+</header>
+
+<!-- HERO -->
+
+<section class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">Research & Academic Exploration</div>
+
+        <h1>
+            Exploring Ideas.<br>
+            Creating <span>Knowledge.</span>
+        </h1>
+
+        <p>
+            My research interests focus on understanding patterns,
+            exploring computational methods and applying data-driven
+            approaches to meaningful academic and real-world problems.
+        </p>
+
+        <div class="hero-line"></div>
+    </div>
+</section>
+
+<!-- RESEARCH PROFILE -->
+
+<section class="section">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small-title">Research Profile</div>
+            <h2>Research Interests & Direction</h2>
+            <p>
+                An overview of my academic research interests and areas
+                of exploration.
+            </p>
+        </div>
+
+        <div class="research-intro">
+            <p>
+                My research journey involves exploring the intersection
+                of <strong>computer science, data analytics and
+                computational research</strong>. I am particularly
+                interested in using analytical and computational
+                techniques to identify patterns, interpret information
+                and develop meaningful insights. My academic interests
+                include bibliometric analysis, sustainable development
+                research, natural language processing and computational
+                authorship analysis.
+            </p>
+        </div>
+
+        <div class="interest-grid">
+
+            <div class="interest-card">
+                <div class="interest-icon">⌕</div>
+                <h3>Bibliometric Analysis</h3>
+                <p>Exploring research trends, publication patterns, citation networks and scholarly contributions.</p>
+            </div>
+
+            <div class="interest-card">
+                <div class="interest-icon">🌱</div>
+                <h3>Sustainable Development</h3>
+                <p>Understanding research perspectives and emerging academic trends in sustainable development.</p>
+            </div>
+
+            <div class="interest-card">
+                <div class="interest-icon">⌘</div>
+                <h3>Natural Language Processing</h3>
+                <p>Exploring computational techniques for analysing and understanding human language.</p>
+            </div>
+
+            <div class="interest-card">
+                <div class="interest-icon">✍</div>
+                <h3>Stylometry</h3>
+                <p>Studying linguistic patterns and writing-style characteristics through computational methods.</p>
+            </div>
+
+            <div class="interest-card">
+                <div class="interest-icon">◈</div>
+                <h3>Authorship Attribution</h3>
+                <p>Investigating methods to analyse writing patterns and distinguish authorship in textual corpora.</p>
+            </div>
+
+            <div class="interest-card">
+                <div class="interest-icon">▦</div>
+                <h3>Artificial Intelligence & ML</h3>
+                <p>Applying machine learning and data-driven methods to research and analytical problems.</p>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- PUBLISHED RESEARCH -->
+
+<section class="section" style="background:var(--navy2);">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small-title">Research Contributions</div>
+            <h2>Published Research</h2>
+            <p>My published academic research contribution.</p>
+        </div>
+
+        <div class="publication-card">
+
+            <div>
+                <div class="publication-label">✓ Published Research</div>
+
+                <h3>
+                    A Bibliometric Examination of Sustainable Development
+                    Research in Business: Insights from the Web of Science
+                </h3>
+
+                <p class="publication-description">
+                    This research examines the scholarly landscape of
+                    sustainable development research in the business
+                    domain through bibliometric analysis using data
+                    from the Web of Science.
+                </p>
+
+                <div class="publication-meta">
+                    <span>◈ Research Area: Bibliometric Analysis</span>
+                    <span>◈ Domain: Sustainable Development & Business</span>
+                    <span>◈ Database: Web of Science</span>
+                </div>
+
+                <div class="publication-actions">
+                    <a href="https://orcid.org/0009-0007-4857-8089"
+                       target="_blank" rel="noopener noreferrer"
+                       class="btn btn-primary">
+                        View ORCID Profile ↗
+                    </a>
+                    <a href="#orcid" class="btn btn-outline">
+                        Researcher Profile
+                    </a>
+                </div>
+            </div>
+
+            <div class="publication-number">01</div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ONGOING RESEARCH -->
+
+<section class="section ongoing-section">
+    <div class="container">
+
+        <div class="section-heading">
+            <div class="small-title">Work in Progress</div>
+            <h2>Ongoing Research</h2>
+            <p>
+                Current research exploration and academic work
+                under development.
+            </p>
+        </div>
+
+        <div class="ongoing-card">
+
+            <div class="ongoing-label">◉ Manuscript in Progress</div>
+
+            <h3>
+                Authorship Attribution in Bengali and Maithili Corpora:
+                A Comparative Study Using Authorship Vectors
+            </h3>
+
+            <p>
+                This research explores computational authorship
+                attribution across Bengali and Maithili literary
+                corpora using authorship vectors and stylometric
+                features. It investigates linguistic patterns and
+                machine learning-based approaches for distinguishing
+                writing styles across authors and languages.
+            </p>
+
+            <div class="research-tags">
+                <span>Stylometry</span>
+                <span>Authorship Attribution</span>
+                <span>Bengali Language</span>
+                <span>Maithili Language</span>
+                <span>Authorship Vectors</span>
+                <span>Machine Learning</span>
+                <span>Natural Language Processing</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- ORCID -->
+
+<section class="orcid-section" id="orcid">
+    <div class="container">
+
+        <div class="orcid-card">
+
+            <div class="orcid-content">
+                <h2>Connect with My Research</h2>
+
+                <p>
+                    Explore my researcher identity and academic
+                    contributions through my official ORCID profile.
+                </p>
+
+                <div class="orcid-id">
+                    ORCID iD: 0009-0007-4857-8089
+                </div>
+            </div>
+
+            <a href="https://orcid.org/0009-0007-4857-8089"
+               target="_blank" rel="noopener noreferrer"
+               class="orcid-button">
+                View ORCID Research Profile ↗
+            </a>
+
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>
+        © 2026 <span>Soumili Ghosh</span> |
+        Academic & Innovation Portfolio
+    </p>
+</footer>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+
+<script>
+const menuToggle = document.getElementById("menuToggle");
+const mainNav = document.getElementById("mainNav");
+
+menuToggle.addEventListener("click", () => {
+    const isOpen = mainNav.classList.toggle("active");
+    menuToggle.setAttribute("aria-expanded", isOpen);
+    menuToggle.textContent = isOpen ? "✕" : "☰";
+});
+
+mainNav.querySelectorAll("a").forEach(link => {
+    link.addEventListener("click", () => {
+        mainNav.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    });
+});
+
+document.addEventListener("keydown", event => {
+    if (event.key === "Escape") {
+        mainNav.classList.remove("active");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.textContent = "☰";
+    }
+});
+
+const backToTop = document.getElementById("backToTop");
+
+window.addEventListener("scroll", () => {
+    backToTop.classList.toggle("show", window.scrollY > 350);
+});
+
+backToTop.addEventListener("click", () => {
+    window.scrollTo({ top: 0, behavior: "smooth" });
+});
+</script>
+
+</body>
+</html>

@@ -1,0 +1,893 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>About Me | Soumili Ghosh - Academic Portfolio</title>
+
+<meta name="description" content="Discover the academic profile, teaching philosophy, professional interests and innovation journey of Soumili Ghosh, Assistant Professor of Computer Applications.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --navy: #06172e;
+    --navy-light: #0b294a;
+    --gold: #e9bd68;
+    --gold-light: #ffdc91;
+    --white: #fffaf0;
+    --muted: #bdcadd;
+    --border: rgba(233,189,104,.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(37,100,155,.22), transparent 35%),
+        radial-gradient(circle at 10% 80%, rgba(37,100,155,.12), transparent 30%),
+        linear-gradient(120deg, #041226, #092344, #06172e);
+}
+
+/* HEADER */
+
+header {
+    min-height: 85px;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: rgba(3,17,36,.92);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 8px 30px rgba(0,0,0,.15);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    width: 56px;
+    height: 56px;
+    padding: 3px;
+    border-radius: 10px;
+    background: rgba(255,255,255,.06);
+}
+
+.brand-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.brand-text h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 21px;
+}
+
+.brand-text p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 2vw, 27px);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 13px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+nav a.active {
+    font-weight: 700;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--gold);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* PAGE TITLE */
+
+.page-heading {
+    padding: 80px 7% 40px;
+    text-align: center;
+    animation: fadeUp .8s ease both;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold-light);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 17px;
+}
+
+.page-heading h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(45px, 6vw, 75px);
+    line-height: 1.15;
+}
+
+.page-heading h1 span {
+    color: var(--gold);
+}
+
+.page-heading p {
+    color: var(--muted);
+    margin-top: 17px;
+    font-size: 15px;
+    line-height: 1.8;
+}
+
+/* ABOUT MAIN */
+
+.about-container {
+    width: min(1180px, 88%);
+    margin: 35px auto 100px;
+    display: grid;
+    grid-template-columns: 390px 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.profile-card {
+    padding: 13px;
+    border: 1px solid rgba(233,189,104,.55);
+    border-radius: 22px;
+    background: rgba(255,255,255,.035);
+    box-shadow: 0 25px 60px rgba(0,0,0,.25);
+    animation: fadeLeft .9s ease both;
+}
+
+.profile-card img {
+    width: 100%;
+    height: 475px;
+    object-fit: cover;
+    object-position: center 15%;
+    border-radius: 14px;
+    display: block;
+}
+
+.profile-caption {
+    padding: 20px 10px 10px;
+    text-align: center;
+}
+
+.profile-caption h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 26px;
+}
+
+.profile-caption p {
+    color: var(--muted);
+    font-size: 13px;
+    margin-top: 7px;
+}
+
+.about-content {
+    animation: fadeRight .9s ease both;
+}
+
+.about-tag {
+    display: inline-block;
+    padding: 9px 17px;
+    border: 1px solid rgba(233,189,104,.5);
+    border-radius: 30px;
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 22px;
+}
+
+.about-content h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 47px);
+    line-height: 1.25;
+    margin-bottom: 23px;
+}
+
+.about-content h2 span {
+    color: var(--gold);
+}
+
+.about-content p {
+    color: #c5d1df;
+    font-size: 14px;
+    line-height: 1.95;
+    margin-bottom: 16px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+    margin-top: 28px;
+}
+
+.info-box {
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(255,255,255,.1);
+    background: rgba(255,255,255,.045);
+    transition: .3s ease;
+}
+
+.info-box:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+    background: rgba(233,189,104,.07);
+}
+
+.info-box span {
+    display: block;
+    color: var(--gold);
+    font-size: 11px;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-box strong {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/* INTEREST SECTION */
+
+.section {
+    padding: 85px 7%;
+    background: rgba(1,12,27,.42);
+    border-top: 1px solid rgba(255,255,255,.05);
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.section-title small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+.section-title h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 45px);
+    margin-top: 13px;
+}
+
+.section-title h2 span {
+    color: var(--gold);
+}
+
+.interest-grid {
+    max-width: 1180px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 23px;
+}
+
+.interest-card {
+    padding: 32px 27px;
+    min-height: 225px;
+    background: linear-gradient(145deg, rgba(18,54,88,.75), rgba(5,24,46,.85));
+    border: 1px solid rgba(233,189,104,.2);
+    border-radius: 16px;
+    transition: .35s ease;
+}
+
+.interest-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    box-shadow: 0 15px 35px rgba(0,0,0,.2);
+}
+
+.interest-card .icon {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.interest-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold-light);
+    font-size: 21px;
+    margin-bottom: 13px;
+}
+
+.interest-card p {
+    color: var(--muted);
+    line-height: 1.8;
+    font-size: 13px;
+}
+
+/* TEACHING PHILOSOPHY */
+
+.philosophy {
+    width: min(1050px, 88%);
+    margin: 85px auto;
+    padding: 55px 8%;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: linear-gradient(135deg, rgba(12,43,76,.8), rgba(5,22,43,.85));
+    box-shadow: 0 20px 50px rgba(0,0,0,.15);
+}
+
+.philosophy small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.philosophy h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 40px);
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.philosophy h2 span {
+    color: var(--gold);
+}
+
+.philosophy p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #899bb0;
+    background: #041226;
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1100px) {
+    header {
+        padding: 12px 3%;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .about-container {
+        grid-template-columns: 340px 1fr;
+        gap: 35px;
+    }
+}
+
+@media(max-width: 850px) {
+    header {
+        padding: 12px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 24px 7%;
+        background: #071b35;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        border-bottom: 1px solid var(--gold);
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        max-width: 650px;
+        gap: 40px;
+    }
+
+    .profile-card {
+        max-width: 420px;
+        width: 100%;
+        margin: auto;
+    }
+
+    .interest-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 550px) {
+    .brand-logo {
+        width: 46px;
+        height: 46px;
+    }
+
+    .brand-text h2 {
+        font-size: 18px;
+    }
+
+    .page-heading {
+        padding: 55px 6% 25px;
+    }
+
+    .about-container {
+        width: 90%;
+        margin-top: 25px;
+    }
+
+    .profile-card img {
+        height: 420px;
+    }
+
+    .about-content h2 {
+        font-size: 33px;
+    }
+
+    .info-grid,
+    .interest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section {
+        padding: 65px 6%;
+    }
+
+    .philosophy {
+        padding: 40px 7%;
+        margin: 60px auto;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="brand">
+
+        <div class="brand-logo">
+            <img
+    src="../assets/images/gcms logo.png"
+    alt="George College Logo">
+        </div>
+
+        <div class="brand-text">
+            <h2>Soumili Ghosh</h2>
+            <p>Academic & Innovation Portfolio</p>
+        </div>
+
+    </div>
+
+    <button
+        class="menu-btn"
+        id="menuBtn"
+        onclick="toggleMenu()"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+    </button>
+    <nav id="mainNav">
+
+        <a href="../index.html">Home</a>
+    
+        <a href="about.html" class="active">About Me</a>
+    
+        <a href="education.html">Education</a>
+    
+        <a href="teaching.html">Teaching</a>
+    
+        <a href="resource.html">Resources</a>
+    
+        <a href="research.html">Research</a>
+    
+        <a href="projects.html">Projects</a>
+    
+        <a href="contact.html">Contact</a>
+    
+    </nav>
+
+</header>
+
+<main>
+
+    <!-- PAGE HEADING -->
+
+    <section class="page-heading">
+
+        <div class="eyebrow">
+            Get to Know Me
+        </div>
+
+        <h1>
+            About <span>Me</span>
+        </h1>
+
+        <p>
+            My academic journey, professional identity and passion for technology.
+        </p>
+
+    </section>
+
+
+    <!-- ABOUT PROFILE -->
+
+    <section class="about-container">
+
+        <div class="profile-card">
+
+            <img
+    src="../assets/images/soumili.png"
+    alt="Soumili Ghosh - Assistant Professor">
+
+            <div class="profile-caption">
+
+                <h3>Soumili Ghosh</h3>
+
+                <p>
+                    Assistant Professor | Computer Applications
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="about-content">
+
+            <div class="about-tag">
+                ACADEMIC PROFILE
+            </div>
+
+            <h2>
+                Learning, Teaching & <span>Innovating.</span>
+            </h2>
+
+            <p>
+                Hello! I am Soumili Ghosh, an Assistant Professor in the
+                Department of Computer Applications at George College of
+                Management & Science.
+            </p>
+
+            <p>
+                I have completed my Master of Computer Applications (MCA)
+                from Heritage Institute of Technology under MAKAUT.
+                My academic foundation also includes a Bachelor of Computer
+                Applications (BCA).
+            </p>
+
+            <p>
+                My interests include Artificial Intelligence, Machine Learning,
+                Data Analytics, Software Development and Research.
+                I enjoy exploring how technology can solve practical problems
+                and create meaningful learning experiences.
+            </p>
+
+            <p>
+                As an educator, I aim to make technical concepts easier to
+                understand through practical examples, interactive learning
+                and project-based activities.
+            </p>
+
+
+            <div class="info-grid">
+
+                <div class="info-box">
+                    <span>Current Role</span>
+                    <strong>Assistant Professor</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>Department</span>
+                    <strong>Computer Applications</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>Postgraduate</span>
+                    <strong>MCA – MAKAUT</strong>
+                </div>
+
+                <div class="info-box">
+                    <span>Undergraduate</span>
+                    <strong>BCA – MAKAUT</strong>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- AREAS OF INTEREST -->
+
+    <section class="section">
+
+        <div class="section-title">
+
+            <small>What Drives Me</small>
+
+            <h2>
+                Areas of <span>Interest</span>
+            </h2>
+
+        </div>
+
+
+        <div class="interest-grid">
+
+            <div class="interest-card">
+
+                <div class="icon">🤖</div>
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>
+                    Exploring intelligent systems, machine learning models
+                    and AI-powered applications for real-world problems.
+                </p>
+
+            </div>
+
+
+            <div class="interest-card">
+
+                <div class="icon">📊</div>
+
+                <h3>Data Analytics</h3>
+
+                <p>
+                    Discovering meaningful insights from data through
+                    analysis, visualization and predictive techniques.
+                </p>
+
+            </div>
+
+
+            <div class="interest-card">
+
+                <div class="icon">🔬</div>
+
+                <h3>Research & Innovation</h3>
+
+                <p>
+                    Interested in academic research, experimentation,
+                    authorship analysis and technology-driven innovation.
+                </p>
+
+            </div>
+
+
+            <div class="interest-card">
+
+                <div class="icon">💻</div>
+
+                <h3>Software Development</h3>
+
+                <p>
+                    Building practical applications and exploring
+                    programming, web technologies and software solutions.
+                </p>
+
+            </div>
+
+
+            <div class="interest-card">
+
+                <div class="icon">🎓</div>
+
+                <h3>Teaching & Learning</h3>
+
+                <p>
+                    Making computer science concepts accessible through
+                    practical examples, projects and interactive teaching.
+                </p>
+
+            </div>
+
+
+            <div class="interest-card">
+
+                <div class="icon">🌐</div>
+
+                <h3>Emerging Technologies</h3>
+
+                <p>
+                    Exploring new tools and technologies that can improve
+                    education, productivity and digital experiences.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEACHING PHILOSOPHY -->
+
+    <section class="philosophy">
+
+        <small>My Philosophy</small>
+
+        <h2>
+            "Technology becomes meaningful when
+            <span>knowledge creates impact.</span>"
+        </h2>
+
+        <p>
+            My approach towards teaching, learning, research and innovation
+            is guided by curiosity, creativity and continuous improvement.
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 Soumili Ghosh | Academic & Innovation Portfolio
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function toggleMenu() {
+
+    const nav = document.getElementById("mainNav");
+    const button = document.getElementById("menuBtn");
+
+    nav.classList.toggle("open");
+
+    const isOpen = nav.classList.contains("open");
+
+    button.setAttribute("aria-expanded", isOpen);
+
+    button.textContent = isOpen ? "✕" : "☰";
+
+}
+
+document.querySelectorAll("#mainNav a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        document.getElementById("mainNav").classList.remove("open");
+
+        document.getElementById("menuBtn").textContent = "☰";
+
+        document.getElementById("menuBtn").setAttribute("aria-expanded", "false");
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>

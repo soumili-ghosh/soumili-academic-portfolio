@@ -1,0 +1,1549 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Teaching | Soumili Ghosh - Academic Portfolio</title>
+
+<meta name="description" content="Explore the teaching profile, subject expertise, teaching methodology and academic practices of Soumili Ghosh.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+:root {
+    --navy: #06172e;
+    --navy-light: #0b294a;
+    --gold: #e9bd68;
+    --gold-light: #ffdc91;
+    --white: #fffaf0;
+    --muted: #bdcadd;
+    --border: rgba(233,189,104,.25);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: var(--navy);
+    color: var(--white);
+    font-family: 'DM Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(circle at 80% 20%, rgba(37,100,155,.22), transparent 35%),
+        radial-gradient(circle at 10% 80%, rgba(37,100,155,.12), transparent 30%),
+        linear-gradient(120deg, #041226, #092344, #06172e);
+}
+
+/* HEADER */
+
+header {
+    min-height: 85px;
+    padding: 12px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    background: rgba(3,17,36,.92);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(18px);
+    box-shadow: 0 8px 30px rgba(0,0,0,.15);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    width: 56px;
+    height: 56px;
+    padding: 3px;
+    border-radius: 10px;
+    background: rgba(255,255,255,.06);
+}
+
+.brand-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.brand-text h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold);
+    font-size: 21px;
+}
+
+.brand-text p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 3px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: clamp(12px, 2vw, 27px);
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--white);
+    font-size: 13px;
+    white-space: nowrap;
+    transition: .3s;
+}
+
+nav a:hover,
+nav a.active {
+    color: var(--gold);
+}
+
+nav a.active {
+    font-weight: 700;
+}
+
+.menu-btn {
+    display: none;
+    background: none;
+    border: none;
+    color: var(--gold);
+    font-size: 28px;
+    cursor: pointer;
+}
+
+/* COMMON SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+.section-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 46px);
+    margin-top: 14px;
+}
+
+.section-heading h2 span {
+    color: var(--gold);
+}
+
+.section-heading p {
+    max-width: 700px;
+    margin: 15px auto 0;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* HERO */
+
+.hero {
+    text-align: center;
+    padding: 100px 7% 85px;
+    animation: fadeUp .8s ease both;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: var(--gold-light);
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(43px, 6vw, 76px);
+    line-height: 1.2;
+}
+
+.hero h1 span {
+    color: var(--gold);
+}
+
+.hero p {
+    max-width: 730px;
+    margin: 22px auto 0;
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+/* TEACHING PROFILE */
+
+.profile-section {
+    padding: 75px 7%;
+    background: rgba(1,12,27,.38);
+    border-top: 1px solid rgba(255,255,255,.05);
+}
+
+.profile-card {
+    max-width: 1050px;
+    margin: auto;
+    padding: 38px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    background: linear-gradient(
+        135deg,
+        rgba(18,54,88,.78),
+        rgba(5,24,46,.9)
+    );
+    display: grid;
+    grid-template-columns: 1fr auto;
+    align-items: center;
+    gap: 30px;
+    transition: .3s;
+}
+
+.profile-card:hover {
+    border-color: var(--gold);
+}
+
+.profile-label {
+    display: inline-block;
+    color: var(--gold-light);
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+}
+
+.profile-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.profile-card .designation {
+    color: var(--gold);
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.profile-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.profile-icon {
+    width: 115px;
+    height: 115px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(233,189,104,.09);
+    border: 1px solid rgba(233,189,104,.35);
+    color: var(--gold-light);
+    font-size: 48px;
+}
+
+/* SUBJECTS */
+
+.subjects-section {
+    padding: 90px 7%;
+}
+
+.subjects-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.subject-card {
+    padding: 28px 24px;
+    min-height: 190px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,.04);
+    transition: .35s ease;
+}
+
+.subject-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--gold);
+    background: rgba(233,189,104,.06);
+    box-shadow: 0 15px 35px rgba(0,0,0,.16);
+}
+
+.subject-icon {
+    width: 49px;
+    height: 49px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 13px;
+    background: rgba(233,189,104,.10);
+    color: var(--gold-light);
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.subject-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: var(--gold-light);
+    margin-bottom: 9px;
+}
+
+.subject-card p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+/* TEACHING METHODOLOGY */
+
+.methodology-section {
+    padding: 90px 7%;
+    background: rgba(1,12,27,.38);
+    border-top: 1px solid rgba(255,255,255,.05);
+}
+
+.methodology-grid {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.method-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+    padding: 27px;
+    border-radius: 16px;
+    background: linear-gradient(
+        135deg,
+        rgba(18,54,88,.60),
+        rgba(5,24,46,.8)
+    );
+    border: 1px solid var(--border);
+    transition: .3s;
+}
+
+.method-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.method-number {
+    flex-shrink: 0;
+    width: 45px;
+    height: 45px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: rgba(233,189,104,.12);
+    color: var(--gold-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+}
+
+.method-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    color: var(--gold-light);
+    margin-bottom: 9px;
+}
+
+.method-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* CLASSROOM PRACTICES */
+
+.classroom-section {
+    padding: 90px 7%;
+}
+
+.practice-container {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.practice-card {
+    padding: 27px;
+    border-radius: 16px;
+    border: 1px solid var(--border);
+    background: rgba(255,255,255,.04);
+    transition: .3s;
+}
+
+.practice-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--gold);
+}
+
+.practice-card .symbol {
+    font-size: 29px;
+    margin-bottom: 17px;
+}
+
+.practice-card h3 {
+    color: var(--gold-light);
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.practice-card p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+/* TEACHING PHILOSOPHY */
+
+.philosophy-section {
+    padding: 85px 7%;
+    background: rgba(1,12,27,.38);
+    border-top: 1px solid rgba(255,255,255,.05);
+}
+
+.philosophy-card {
+    width: min(1050px, 100%);
+    margin: auto;
+    padding: 65px 8%;
+    text-align: center;
+    border-radius: 20px;
+    border: 1px solid var(--border);
+    background:
+        radial-gradient(circle at 90% 20%, rgba(233,189,104,.10), transparent 35%),
+        linear-gradient(135deg, rgba(12,43,76,.8), rgba(5,22,43,.9));
+}
+
+.philosophy-card small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    font-size: 11px;
+}
+
+.philosophy-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(27px, 4vw, 43px);
+    line-height: 1.45;
+    margin: 22px 0;
+}
+
+.philosophy-card h2 span {
+    color: var(--gold);
+}
+
+.philosophy-card p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* STUDENT SUPPORT */
+
+.support-section {
+    padding: 90px 7%;
+}
+
+.support-grid {
+    max-width: 1050px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.support-card {
+    padding: 27px;
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    background: rgba(255,255,255,.04);
+    transition: .3s;
+}
+
+.support-card:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+}
+
+.support-card h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold-light);
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.support-card ul {
+    list-style: none;
+}
+
+.support-card li {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+    padding: 7px 0;
+    border-bottom: 1px solid rgba(255,255,255,.06);
+}
+
+.support-card li:last-child {
+    border-bottom: none;
+}
+
+.support-card li::before {
+    content: "✦";
+    color: var(--gold);
+    margin-right: 10px;
+}
+
+/* ACADEMIC ACTIVITIES */
+
+.activities-section {
+    padding: 85px 7%;
+    background: rgba(1,12,27,.38);
+    border-top: 1px solid rgba(255,255,255,.05);
+}
+
+.activities-box {
+    max-width: 1000px;
+    margin: auto;
+    padding: 38px;
+    border-radius: 18px;
+    border: 1px solid var(--border);
+    background: linear-gradient(
+        135deg,
+        rgba(18,54,88,.60),
+        rgba(5,24,46,.85)
+    );
+    text-align: center;
+}
+
+.activities-box h3 {
+    font-family: 'Playfair Display', serif;
+    color: var(--gold-light);
+    font-size: 25px;
+    margin-bottom: 13px;
+}
+
+.activities-box p {
+    max-width: 750px;
+    margin: auto;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+/* CLOSING */
+
+.closing-section {
+    width: min(1050px, 88%);
+    margin: 80px auto 90px;
+    padding: 55px 8%;
+    text-align: center;
+    border: 1px solid var(--border);
+    border-radius: 20px;
+    background: linear-gradient(
+        135deg,
+        rgba(12,43,76,.8),
+        rgba(5,22,43,.85)
+    );
+}
+
+.closing-section small {
+    color: var(--gold);
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+.closing-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(25px, 4vw, 39px);
+    line-height: 1.5;
+    margin: 20px 0;
+}
+
+.closing-section h2 span {
+    color: var(--gold);
+}
+
+.closing-section p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #899bb0;
+    background: #041226;
+    font-size: 12px;
+    border-top: 1px solid var(--border);
+}
+
+/* ANIMATIONS */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* RESPONSIVE */
+
+@media(max-width: 1000px) {
+
+    header {
+        padding: 12px 3%;
+        gap: 15px;
+    }
+
+    nav {
+        gap: 13px;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .subjects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .practice-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media(max-width: 850px) {
+
+    header {
+        padding: 12px 5%;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        padding: 24px 7%;
+        background: #071b35;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        border-bottom: 1px solid var(--gold);
+    }
+
+    nav.open {
+        display: flex;
+    }
+
+    .profile-card {
+        grid-template-columns: 1fr;
+    }
+
+    .profile-icon {
+        width: 85px;
+        height: 85px;
+        font-size: 35px;
+    }
+
+    .methodology-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media(max-width: 550px) {
+
+    .brand-logo {
+        width: 46px;
+        height: 46px;
+    }
+
+    .brand-text h2 {
+        font-size: 18px;
+    }
+
+    .hero {
+        padding: 65px 6% 50px;
+    }
+
+    .profile-section,
+    .subjects-section,
+    .methodology-section,
+    .classroom-section,
+    .philosophy-section,
+    .support-section,
+    .activities-section {
+        padding: 65px 6%;
+    }
+
+    .profile-card {
+        padding: 25px;
+    }
+
+    .profile-card h3 {
+        font-size: 24px;
+    }
+
+    .subjects-grid,
+    .practice-container,
+    .support-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .subject-card {
+        min-height: auto;
+    }
+
+    .method-card {
+        padding: 22px;
+        gap: 14px;
+    }
+
+    .philosophy-card {
+        padding: 42px 7%;
+    }
+
+    .activities-box {
+        padding: 27px 22px;
+    }
+
+    .closing-section {
+        padding: 40px 7%;
+        margin: 55px auto 65px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        transition-duration: .01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header>
+
+    <div class="brand">
+
+        <div class="brand-logo">
+            <img
+                src="../assets/images/gcms logo.png"
+                alt="George College Logo">
+        </div>
+
+        <div class="brand-text">
+            <h2>Soumili Ghosh</h2>
+            <p>Academic & Innovation Portfolio</p>
+        </div>
+
+    </div>
+
+    <button
+        class="menu-btn"
+        id="menuBtn"
+        onclick="toggleMenu()"
+        aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <nav id="mainNav">
+        <a href="../index.html">⌂ Home</a>
+        <a href="about.html">About</a>
+        <a href="education.html">Education</a>
+        <a href="teaching.html" class="active">Teaching</a>
+        <a href="resource.html">Resources</a>
+        <a href="research.html">Research</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+
+<main>
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="eyebrow">
+            Teaching Portfolio
+        </div>
+
+        <h1>
+            Teaching Beyond <span>Classrooms</span>
+        </h1>
+
+        <p>
+            Empowering students through knowledge, practical learning
+            and innovation. My approach to teaching focuses on
+            building strong concepts, encouraging curiosity and
+            connecting academic knowledge with real-world applications.
+        </p>
+
+    </section>
+
+
+    <!-- TEACHING PROFILE -->
+
+    <section class="profile-section">
+
+        <div class="section-heading">
+
+            <small>Professional Profile</small>
+
+            <h2>
+                My Teaching <span>Profile</span>
+            </h2>
+
+        </div>
+
+        <div class="profile-card">
+
+            <div>
+
+                <span class="profile-label">
+                    Academic Position
+                </span>
+
+                <h3>Assistant Professor</h3>
+
+                <p class="designation">
+                    Department of Computer Applications
+                </p>
+
+                <p>
+                    George College of Management & Science
+                </p>
+
+                <p style="margin-top:15px;">
+                    Passionate about computer science education,
+                    technology and academic development. Focused on
+                    making complex concepts easier to understand
+                    through structured explanations, practical
+                    demonstrations and interactive learning.
+                </p>
+
+            </div>
+
+            <div class="profile-icon">
+                ♙
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- SUBJECTS I TEACH -->
+
+    <section class="subjects-section">
+
+        <div class="section-heading">
+
+            <small>Academic Expertise</small>
+
+            <h2>
+                Subjects I <span>Teach</span>
+            </h2>
+
+            <p>
+                Exploring different areas of computer applications,
+                information technology, business and research.
+            </p>
+
+        </div>
+
+        <div class="subjects-grid">
+
+            <div class="subject-card">
+
+                <div class="subject-icon">📚</div>
+
+                <h3>Research Methodology</h3>
+
+                <p>
+                    Research fundamentals, research design,
+                    data analysis, statistical concepts
+                    and academic research practices.
+                </p>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">⚙️</div>
+
+                <h3>IT Service Management</h3>
+
+                <p>
+                    IT service concepts, ITIL framework,
+                    service management practices and
+                    IT service delivery.
+                </p>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">🛒</div>
+
+                <h3>E-Commerce</h3>
+
+                <p>
+                    Electronic business models, online
+                    transactions, digital commerce
+                    and e-business concepts.
+                </p>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">📈</div>
+
+                <h3>Digital Marketing</h3>
+
+                <p>
+                    Digital marketing fundamentals,
+                    online promotion, search engine
+                    concepts and social media marketing.
+                </p>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">💻</div>
+
+                <h3>Computer Fundamentals</h3>
+
+                <p>
+                    Computer architecture, hardware,
+                    software, memory, operating concepts
+                    and basic computing principles.
+                </p>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">🐍</div>
+
+                <h3>Python Programming</h3>
+
+                <p>
+                    Programming fundamentals, Python
+                    syntax, data structures, functions
+                    and practical coding exercises.
+                </p>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">🤖</div>
+
+                <h3>Artificial Intelligence</h3>
+
+                <p>
+                    AI fundamentals, intelligent systems,
+                    problem-solving approaches and
+                    emerging AI applications.
+                </p>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">🖥️</div>
+
+                <h3>Operating Systems</h3>
+
+                <p>
+                    Operating system concepts,
+                    process management, memory
+                    management and system operations.
+                </p>
+
+            </div>
+
+
+            <div class="subject-card">
+
+                <div class="subject-icon">⌨️</div>
+
+                <h3>UNIX</h3>
+
+                <p>
+                    UNIX environment, command-line
+                    operations, file management,
+                    shell concepts and system utilities.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEACHING METHODOLOGY -->
+
+    <section class="methodology-section">
+
+        <div class="section-heading">
+
+            <small>My Approach to Education</small>
+
+            <h2>
+                Teaching <span>Methodology</span>
+            </h2>
+
+            <p>
+                A combination of structured instruction,
+                active participation and practical learning
+                to create an effective academic environment.
+            </p>
+
+        </div>
+
+        <div class="methodology-grid">
+
+            <div class="method-card">
+
+                <div class="method-number">01</div>
+
+                <div>
+
+                    <h3>Concept-Based Learning</h3>
+
+                    <p>
+                        Building strong foundational knowledge
+                        by explaining concepts step by step
+                        before moving towards advanced topics.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <div class="method-number">02</div>
+
+                <div>
+
+                    <h3>Demonstration-Based Learning</h3>
+
+                    <p>
+                        Using live demonstrations, examples,
+                        visual explanations and practical
+                        illustrations to simplify complex topics.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <div class="method-number">03</div>
+
+                <div>
+
+                    <h3>Experiential Learning</h3>
+
+                    <p>
+                        Encouraging students to learn through
+                        hands-on activities, practical exercises
+                        and direct application of concepts.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <div class="method-number">04</div>
+
+                <div>
+
+                    <h3>Problem-Based Learning</h3>
+
+                    <p>
+                        Developing analytical and logical
+                        thinking through problem-solving
+                        exercises and technical challenges.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <div class="method-number">05</div>
+
+                <div>
+
+                    <h3>Case-Based Learning</h3>
+
+                    <p>
+                        Connecting theoretical concepts
+                        with real-world business, technology
+                        and organizational scenarios.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <div class="method-number">06</div>
+
+                <div>
+
+                    <h3>Collaborative Learning</h3>
+
+                    <p>
+                        Promoting group discussions,
+                        knowledge sharing, peer learning
+                        and collaborative academic activities.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <div class="method-number">07</div>
+
+                <div>
+
+                    <h3>Project-Based Learning</h3>
+
+                    <p>
+                        Encouraging students to apply
+                        academic concepts through projects,
+                        practical tasks and creative solutions.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="method-card">
+
+                <div class="method-number">08</div>
+
+                <div>
+
+                    <h3>Assessment-Based Learning</h3>
+
+                    <p>
+                        Evaluating learning progress through
+                        quizzes, assignments, class tests,
+                        presentations and regular feedback.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CLASSROOM PRACTICES -->
+
+    <section class="classroom-section">
+
+        <div class="section-heading">
+
+            <small>Learning in Action</small>
+
+            <h2>
+                Classroom Teaching <span>Practices</span>
+            </h2>
+
+            <p>
+                Creating an engaging learning environment
+                through interactive and application-oriented
+                classroom activities.
+            </p>
+
+        </div>
+
+        <div class="practice-container">
+
+            <div class="practice-card">
+
+                <div class="symbol">🎯</div>
+
+                <h3>Interactive Lectures</h3>
+
+                <p>
+                    Encouraging active participation,
+                    classroom discussions and
+                    concept-based questioning.
+                </p>
+
+            </div>
+
+
+            <div class="practice-card">
+
+                <div class="symbol">💻</div>
+
+                <h3>Practical Demonstrations</h3>
+
+                <p>
+                    Explaining technical concepts through
+                    coding examples, demonstrations
+                    and practical applications.
+                </p>
+
+            </div>
+
+
+            <div class="practice-card">
+
+                <div class="symbol">🧩</div>
+
+                <h3>Problem-Solving Sessions</h3>
+
+                <p>
+                    Helping students develop logical
+                    reasoning and analytical skills
+                    through structured exercises.
+                </p>
+
+            </div>
+
+
+            <div class="practice-card">
+
+                <div class="symbol">📊</div>
+
+                <h3>Case Studies & Examples</h3>
+
+                <p>
+                    Relating academic concepts to
+                    real-world business and
+                    technological situations.
+                </p>
+
+            </div>
+
+
+            <div class="practice-card">
+
+                <div class="symbol">📝</div>
+
+                <h3>Assignments & Assessments</h3>
+
+                <p>
+                    Using assignments, quizzes,
+                    class tests and presentations
+                    to evaluate student understanding.
+                </p>
+
+            </div>
+
+
+            <div class="practice-card">
+
+                <div class="symbol">🚀</div>
+
+                <h3>Project Guidance</h3>
+
+                <p>
+                    Encouraging independent thinking,
+                    creativity and practical application
+                    through academic projects.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEACHING PHILOSOPHY -->
+
+    <section class="philosophy-section">
+
+        <div class="philosophy-card">
+
+            <small>My Teaching Philosophy</small>
+
+            <h2>
+                Learn to Understand.
+                <span>Practice to Improve.</span>
+                Create to Innovate.
+            </h2>
+
+            <p>
+                I believe that effective teaching goes beyond
+                delivering information. It is about developing
+                curiosity, encouraging independent thinking
+                and helping students apply their knowledge
+                in practical situations. My goal is to make
+                learning meaningful, engaging and connected
+                to real-world challenges.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- STUDENT SUPPORT -->
+
+    <section class="support-section">
+
+        <div class="section-heading">
+
+            <small>Beyond Classroom Teaching</small>
+
+            <h2>
+                Student Learning <span>Support</span>
+            </h2>
+
+            <p>
+                Supporting students throughout their academic
+                journey with learning resources, guidance
+                and skill development.
+            </p>
+
+        </div>
+
+        <div class="support-grid">
+
+            <div class="support-card">
+
+                <h3>Academic Learning Support</h3>
+
+                <ul>
+                    <li>Subject-wise notes and study materials</li>
+                    <li>Assignments and practice questions</li>
+                    <li>Examination preparation guidance</li>
+                    <li>Concept clarification and doubt solving</li>
+                </ul>
+
+            </div>
+
+
+            <div class="support-card">
+
+                <h3>Technical & Professional Development</h3>
+
+                <ul>
+                    <li>Programming practice and coding exercises</li>
+                    <li>Academic project guidance</li>
+                    <li>Research and presentation support</li>
+                    <li>Technical skill development</li>
+                </ul>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ACADEMIC ACTIVITIES -->
+
+    <section class="activities-section">
+
+        <div class="section-heading">
+
+            <small>Academic Engagement</small>
+
+            <h2>
+                Academic & Learning <span>Activities</span>
+            </h2>
+
+        </div>
+
+        <div class="activities-box">
+
+            <h3>Learning Beyond Traditional Lectures</h3>
+
+            <p>
+                Teaching and learning can extend beyond
+                conventional classroom instruction through
+                academic discussions, practical sessions,
+                student presentations, collaborative activities
+                and technology-oriented learning experiences.
+                These activities encourage students to explore,
+                experiment and develop confidence in their skills.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- CLOSING SECTION -->
+
+    <section class="closing-section">
+
+        <small>Inspiring the Next Generation</small>
+
+        <h2>
+            Teaching is not just about sharing knowledge.
+            It is about <span>shaping possibilities.</span>
+        </h2>
+
+        <p>
+            My commitment is to create a learning environment
+            where curiosity is encouraged, ideas are explored
+            and knowledge leads to meaningful growth.
+        </p>
+
+    </section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+    © 2026 Soumili Ghosh | Academic & Innovation Portfolio
+
+</footer>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+function toggleMenu() {
+
+    const nav = document.getElementById("mainNav");
+    const button = document.getElementById("menuBtn");
+
+    nav.classList.toggle("open");
+
+    const isOpen = nav.classList.contains("open");
+
+    button.setAttribute("aria-expanded", isOpen);
+
+    button.textContent = isOpen ? "✕" : "☰";
+
+}
+
+document.querySelectorAll("#mainNav a").forEach(link => {
+
+    link.addEventListener("click", () => {
+
+        document.getElementById("mainNav").classList.remove("open");
+
+        document.getElementById("menuBtn").textContent = "☰";
+
+        document.getElementById("menuBtn").setAttribute(
+            "aria-expanded",
+            "false"
+        );
+
+    });
+
+});
+
+</script>
+
+</body>
+</html>
